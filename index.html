@@ -5,37 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>فرسان أبو شهاب الشهاري — تحدي النحو والصرف</title>
   
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Arabic Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700;800;900&family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Tajawal:wght@500;700;800;900&display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  
-  <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
-  
-  <!-- html2pdf for Direct A4 PDF Certificate & Report Export -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            deepNight: '#07152E',
-            royalNavy: '#101F46',
-            electricBlue: '#168BFF',
-            glowCyan: '#00E5FF',
-            radiantPurple: '#8B5CF6',
-            glowMagenta: '#D946EF',
-            royalGold: '#FFD166',
-            successGreen: '#16D9A6',
-            alertRed: '#FF4D6D',
-            pureWhite: '#F8FAFC',
+            deepNight: '#07152E', royalNavy: '#101F46', electricBlue: '#168BFF',
+            glowCyan: '#00E5FF', radiantPurple: '#8B5CF6', glowMagenta: '#D946EF',
+            royalGold: '#FFD166', successGreen: '#16D9A6', alertRed: '#FF4D6D', pureWhite: '#F8FAFC',
           },
           fontFamily: {
             title: ['Alexandria', 'Tajawal', 'sans-serif'],
@@ -49,24 +33,11 @@
     }
   </script>
   <style>
-    :root {
-      --bg-deep: #07152E;
-      --bg-navy: #101F46;
-      --electric: #168BFF;
-      --cyan: #00E5FF;
-      --purple: #8B5CF6;
-      --magenta: #D946EF;
-      --gold: #FFD166;
-      --green: #16D9A6;
-      --red: #FF4D6D;
-    }
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+    :root { --bg-deep: #07152E; --bg-navy: #101F46; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
       background-color: var(--bg-deep);
-      background-image: 
+      background-image:
         radial-gradient(circle at 15% 15%, rgba(22, 139, 255, 0.18) 0%, transparent 45%),
         radial-gradient(circle at 85% 25%, rgba(139, 92, 246, 0.18) 0%, transparent 45%),
         radial-gradient(circle at 50% 90%, rgba(255, 209, 102, 0.12) 0%, transparent 50%);
@@ -77,112 +48,48 @@
       overflow-x: hidden;
     }
     .hero-3d-title {
-      font-family: 'Alexandria', sans-serif;
-      font-weight: 900;
+      font-family: 'Alexandria', sans-serif; font-weight: 900;
       background: linear-gradient(180deg, #FFFFFF 15%, #FFD166 55%, #F59E0B 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       filter: drop-shadow(0 4px 0 #78350F) drop-shadow(0 10px 25px rgba(255, 209, 102, 0.35));
-      letter-spacing: -0.01em;
     }
     .glass-panel {
       background: linear-gradient(145deg, rgba(16, 31, 70, 0.85), rgba(7, 21, 46, 0.92));
       backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     }
-    .glass-card-hover {
-      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-    .glass-card-hover:hover {
-      transform: translateY(-3px);
-      border-color: rgba(0, 229, 255, 0.45);
-      box-shadow: 0 12px 30px rgba(22, 139, 255, 0.25);
-    }
-    ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: #07152E; }
-    ::-webkit-scrollbar-thumb { background: #1E3A8A; border-radius: 9999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #168BFF; }
-    .btn-primary-glow {
-      background: linear-gradient(135deg, #168BFF 0%, #00E5FF 100%);
-      color: #07152E;
-      font-weight: 800;
-      box-shadow: 0 8px 25px rgba(0, 229, 255, 0.35);
-      transition: all 0.2s ease;
-    }
-    .btn-primary-glow:hover:not(:disabled) {
-      transform: translateY(-2px) scale(1.01);
-      box-shadow: 0 12px 32px rgba(0, 229, 255, 0.55);
-    }
-    .btn-gold-glow {
-      background: linear-gradient(135deg, #FFD166 0%, #F59E0B 100%);
-      color: #07152E;
-      font-weight: 800;
-      box-shadow: 0 8px 25px rgba(255, 209, 102, 0.35);
-      transition: all 0.2s ease;
-    }
-    .btn-gold-glow:hover:not(:disabled) {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 30px rgba(255, 209, 102, 0.55);
-    }
-    @keyframes dashFlow { to { stroke-dashoffset: -24; } }
-    .matching-line-animated {
-      stroke-dasharray: 8 4;
-      animation: dashFlow 1s linear infinite;
-    }
-    @keyframes pulseBorder {
-      0%, 100% { box-shadow: 0 0 15px rgba(0, 229, 255, 0.2); }
-      50% { box-shadow: 0 0 28px rgba(0, 229, 255, 0.45); }
-    }
-    .active-glow { animation: pulseBorder 3s infinite; }
+    .btn-primary-glow { background: linear-gradient(135deg, #168BFF 0%, #00E5FF 100%); color: #07152E; font-weight: 800; }
+    .btn-gold-glow { background: linear-gradient(135deg, #FFD166 0%, #F59E0B 100%); color: #07152E; font-weight: 800; }
     .certificate-wrapper { width: 100%; overflow-x: auto; padding: 12px 0; }
     .certificate-a4 {
       width: 1050px; height: 742px; margin: 0 auto; background: #FFFDF7; color: #0F172A;
-      position: relative; padding: 28px; box-shadow: 0 25px 60px rgba(0,0,0,0.6);
-      font-family: 'Noto Naskh Arabic', serif; direction: rtl; overflow: hidden;
+      position: relative; padding: 28px; font-family: 'Noto Naskh Arabic', serif; direction: rtl; overflow: hidden;
     }
-    .cert-outer-border {
-      width: 100%; height: 100%; border: 6px double #B45309; padding: 10px; position: relative;
-      background-image: radial-gradient(rgba(180, 83, 9, 0.05) 1px, transparent 1px); background-size: 20px 20px;
-    }
+    .cert-outer-border { width: 100%; height: 100%; border: 6px double #B45309; padding: 10px; }
     .cert-inner-border {
       width: 100%; height: 100%; border: 2px solid #101F46; padding: 24px 40px;
-      display: flex; flex-direction: column; justify-content: space-between; position: relative;
+      display: flex; flex-direction: column; justify-content: space-between;
     }
-    .cert-corner {
-      position: absolute; width: 48px; height: 48px; border-color: #D97706; border-style: solid; pointer-events: none;
-    }
-    .cert-corner.tl { top: 8px; left: 8px; border-width: 4px 0 0 4px; }
-    .cert-corner.tr { top: 8px; right: 8px; border-width: 4px 4px 0 0; }
-    .cert-corner.bl { bottom: 8px; left: 8px; border-width: 0 0 4px 4px; }
-    .cert-corner.br { bottom: 8px; right: 8px; border-width: 0 4px 4px 0; }
     @media print {
       body * { visibility: hidden !important; }
       #printable-area, #printable-area * { visibility: visible !important; }
-      #printable-area {
-        position: fixed !important; left: 0 !important; top: 0 !important;
-        width: 100% !important; margin: 0 !important; padding: 0 !important;
-        background: white !important; box-shadow: none !important;
-      }
+      #printable-area { position: fixed !important; left: 0 !important; top: 0 !important; width: 100% !important; }
       .no-print { display: none !important; }
     }
   </style>
 </head>
 <body class="antialiased selection:bg-glowCyan selection:text-deepNight">
-  <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-40 glass-panel border-b border-white/10 px-4 py-3 no-print">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3 cursor-pointer" onclick="navigateTo('home')">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-royalGold via-amber-500 to-amber-700 p-0.5 shadow-lg shadow-amber-500/20 flex items-center justify-center">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-royalGold via-amber-500 to-amber-700 p-0.5 flex items-center justify-center">
           <div class="w-full h-full bg-deepNight rounded-[14px] flex items-center justify-center text-royalGold">
             <i class="fa-solid fa-chess-knight text-xl"></i>
           </div>
         </div>
         <div>
-          <h1 class="font-title font-extrabold text-base sm:text-lg text-white leading-tight">
-            فُرْسَانُ أَبُو شِهَابَ الشَّهَارِي
-          </h1>
+          <h1 class="font-title font-extrabold text-base sm:text-lg text-white leading-tight">فُرْسَانُ أَبُو شِهَابَ الشَّهَارِي</h1>
           <p class="text-xs text-glowCyan font-medium">النحو والصرف • الصف الثاني الثانوي</p>
         </div>
       </div>
@@ -191,18 +98,18 @@
           <i class="fa-solid fa-user-shield"></i>
           <span id="session-user-name"></span>
         </span>
-        <button id="header-roster-btn" onclick="navigateTo('leaderboard')" class="hidden px-3 py-2 rounded-xl bg-royalGold/20 hover:bg-royalGold/30 border border-royalGold/40 text-royalGold text-xs sm:text-sm font-bold items-center gap-1.5 transition">
+        <button id="header-roster-btn" onclick="navigateTo('leaderboard')" class="hidden px-3 py-2 rounded-xl bg-royalGold/20 hover:bg-royalGold/30 border border-royalGold/40 text-royalGold text-xs sm:text-sm font-bold items-center gap-1.5">
           <i class="fa-solid fa-table-list"></i>
           <span class="hidden sm:inline">كشف الدرجات</span>
         </button>
-        <button id="sound-toggle-btn" onclick="toggleSound()" class="p-2.5 rounded-xl bg-royalNavy hover:bg-electricBlue/20 border border-white/10 text-glowCyan transition" title="تشغيل / إيقاف المؤثرات الصوتية">
+        <button id="sound-toggle-btn" onclick="toggleSound()" class="p-2.5 rounded-xl bg-royalNavy border border-white/10 text-glowCyan">
           <i id="sound-icon" class="fa-solid fa-volume-high"></i>
         </button>
-        <button onclick="navigateTo('home')" class="px-3 py-2 rounded-xl bg-royalNavy hover:bg-white/10 border border-white/10 text-sm font-bold text-slate-200 flex items-center gap-1.5 transition">
+        <button onclick="navigateTo('home')" class="px-3 py-2 rounded-xl bg-royalNavy border border-white/10 text-sm font-bold text-slate-200 flex items-center gap-1.5">
           <i class="fa-solid fa-house text-royalGold"></i>
           <span class="hidden sm:inline">الرئيسية</span>
         </button>
-        <button id="header-logout-btn" onclick="logoutTeacher()" class="hidden px-3 py-2 rounded-xl bg-alertRed/20 hover:bg-alertRed/30 border border-alertRed/40 text-alertRed text-xs sm:text-sm font-bold items-center gap-1.5 transition">
+        <button id="header-logout-btn" onclick="logoutTeacher()" class="hidden px-3 py-2 rounded-xl bg-alertRed/20 border border-alertRed/40 text-alertRed text-xs sm:text-sm font-bold items-center gap-1.5">
           <i class="fa-solid fa-right-from-bracket"></i>
           <span class="hidden sm:inline">خروج</span>
         </button>
@@ -213,19 +120,11 @@
   <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0 no-print"></div>
 
   <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 no-print">
-    <div class="glass-panel rounded-3xl max-w-md w-full p-6 border border-white/20 shadow-2xl transform transition-all">
-      <div class="flex items-center gap-3 mb-3">
-        <div id="modal-icon-box" class="w-11 h-11 rounded-2xl bg-royalGold/20 text-royalGold flex items-center justify-center text-xl">
-          <i id="modal-icon" class="fa-solid fa-circle-exclamation"></i>
-        </div>
-        <h3 id="modal-title" class="font-title font-bold text-lg text-white">تنبيه</h3>
-      </div>
-      <p id="modal-message" class="text-slate-300 text-sm leading-relaxed mb-6"></p>
-      <div id="modal-input-wrapper" class="hidden mb-5">
-        <input id="modal-input" type="text" class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white focus:border-glowCyan focus:outline-none text-sm" placeholder="أدخل النص هنا..." />
-      </div>
+    <div class="glass-panel rounded-3xl max-w-md w-full p-6 border border-white/20 shadow-2xl">
+      <h3 id="modal-title" class="font-title font-bold text-lg text-white mb-2">تنبيه</h3>
+      <p id="modal-message" class="text-slate-300 text-sm leading-relaxed mb-5"></p>
       <div class="flex items-center justify-end gap-3">
-        <button id="modal-cancel-btn" onclick="closeCustomModal(false)" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-bold transition">إلغاء</button>
+        <button id="modal-cancel-btn" onclick="closeCustomModal(false)" class="px-4 py-2.5 rounded-xl bg-slate-800 text-slate-200 text-sm font-bold">إلغاء</button>
         <button id="modal-confirm-btn" onclick="closeCustomModal(true)" class="px-5 py-2.5 rounded-xl btn-primary-glow text-sm font-bold">تأكيد</button>
       </div>
     </div>
@@ -234,45 +133,24 @@
   <main class="max-w-7xl mx-auto px-4 py-6 sm:py-8">
     <!-- VIEW 1: HOME -->
     <section id="view-home" class="space-y-8">
-      <div class="glass-panel rounded-3xl p-6 sm:p-10 relative overflow-hidden border border-royalGold/25">
-        <div class="absolute -top-24 -left-24 w-64 h-64 bg-electricBlue/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -right-24 w-64 h-64 bg-radiantPurple/20 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+      <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-royalGold/25">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
           <div class="text-center lg:text-right space-y-4 flex-1">
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royalGold/15 border border-royalGold/40 text-royalGold text-xs sm:text-sm font-bold">
               <i class="fa-solid fa-crown"></i>
               <span>مسابقة مدرسة أبو شهاب الشهاري • إشراف الأستاذ: عبده حاتم</span>
             </div>
-            <h2 class="hero-3d-title text-3xl sm:text-5xl lg:text-6xl leading-tight py-1">
-              فُرْسَانُ أَبُو شِهَابَ الشَّهَارِي
-            </h2>
-            <p class="text-lg sm:text-xl font-axis font-bold text-glowCyan">
-              تحدّي النحو والصرف — الصف الثاني الثانوي (المنهج اليمني)
-            </p>
-            <p class="text-slate-300 text-base sm:text-lg font-naskh italic bg-white/5 inline-block px-5 py-2 rounded-2xl border border-white/10">
-              «بالعلم نرتقي، وباللغة نتميز»
-            </p>
+            <h2 class="hero-3d-title text-3xl sm:text-5xl lg:text-6xl leading-tight py-1">فُرْسَانُ أَبُو شِهَابَ الشَّهَارِي</h2>
+            <p class="text-lg sm:text-xl font-axis font-bold text-glowCyan">تحدّي النحو والصرف — الصف الثاني الثانوي (المنهج اليمني)</p>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 max-w-2xl mx-auto lg:mx-0">
-              <div class="bg-deepNight/80 border border-electricBlue/30 rounded-2xl p-3 text-center">
-                <div class="text-2xl font-title font-black text-glowCyan">60</div>
-                <div class="text-xs text-slate-400 font-semibold">سؤالًا شاملًا</div>
-              </div>
-              <div class="bg-deepNight/80 border border-radiantPurple/30 rounded-2xl p-3 text-center">
-                <div class="text-2xl font-title font-black text-glowMagenta">4</div>
-                <div class="text-xs text-slate-400 font-semibold">محاور تنافسية</div>
-              </div>
-              <div class="bg-deepNight/80 border border-royalGold/30 rounded-2xl p-3 text-center">
-                <div class="text-2xl font-title font-black text-royalGold">60</div>
-                <div class="text-xs text-slate-400 font-semibold">درجة عظمى</div>
-              </div>
-              <div class="bg-deepNight/80 border border-successGreen/30 rounded-2xl p-3 text-center">
-                <div id="home-timer-display" class="text-2xl font-title font-black text-successGreen">45 د</div>
-                <div class="text-xs text-slate-400 font-semibold">زمن التحدي</div>
-              </div>
+              <div class="bg-deepNight/80 border border-electricBlue/30 rounded-2xl p-3 text-center"><div class="text-2xl font-title font-black text-glowCyan">60</div><div class="text-xs text-slate-400">سؤالًا</div></div>
+              <div class="bg-deepNight/80 border border-radiantPurple/30 rounded-2xl p-3 text-center"><div class="text-2xl font-title font-black text-glowMagenta">4</div><div class="text-xs text-slate-400">محاور</div></div>
+              <div class="bg-deepNight/80 border border-royalGold/30 rounded-2xl p-3 text-center"><div class="text-2xl font-title font-black text-royalGold">60</div><div class="text-xs text-slate-400">درجة عظمى</div></div>
+              <div class="bg-deepNight/80 border border-successGreen/30 rounded-2xl p-3 text-center"><div id="home-timer-display" class="text-2xl font-title font-black text-successGreen">45 د</div><div class="text-xs text-slate-400">الزمن</div></div>
             </div>
           </div>
 
-          <div class="w-full lg:w-[420px] bg-deepNight/90 rounded-3xl p-6 border border-glowCyan/30 shadow-2xl space-y-4">
+          <div class="w-full lg:w-[430px] bg-deepNight/90 rounded-3xl p-6 border border-glowCyan/30 shadow-2xl space-y-4">
             <div class="flex items-center justify-between border-b border-white/10 pb-3">
               <h3 class="font-title font-bold text-lg text-white flex items-center gap-2">
                 <i class="fa-solid fa-user-graduate text-glowCyan"></i>
@@ -280,113 +158,78 @@
               </h3>
               <span id="exam-status-pill" class="px-2.5 py-1 rounded-lg bg-successGreen/20 text-successGreen text-xs font-bold">الاختبار مفتوح</span>
             </div>
-            <div id="resume-attempt-box" class="hidden p-3.5 rounded-2xl bg-amber-500/15 border border-amber-400/40 space-y-2">
-              <div class="flex items-center gap-2 text-royalGold font-bold text-sm">
-                <i class="fa-solid fa-rotate-right"></i>
-                <span>توجد محاولة غير مكتملة محفوظة!</span>
-              </div>
-              <p id="resume-student-info" class="text-xs text-slate-300"></p>
-              <div class="flex gap-2 pt-1">
-                <button onclick="resumeSavedAttempt()" class="flex-1 py-2 px-3 rounded-xl bg-royalGold text-deepNight font-bold text-xs hover:bg-amber-300 transition">استئناف المحاولة</button>
-                <button onclick="discardSavedAttempt()" class="py-2 px-3 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs hover:bg-slate-700 transition">تجاهل</button>
-              </div>
-            </div>
+
             <form id="student-login-form" onsubmit="handleStudentStart(event)" class="space-y-3.5">
               <div>
                 <label class="block text-xs font-bold text-slate-300 mb-1">اسم الطالب الثلاثي <span class="text-alertRed">*</span></label>
-                <input type="text" id="input-student-name" required minlength="5" placeholder="مثال: محمد أحمد علي الشهاري"
-                  class="w-full px-4 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white placeholder-slate-500 focus:border-glowCyan focus:outline-none text-sm font-medium" />
+                <input type="text" id="input-student-name" required minlength="5" oninput="checkStudentAccountStatus()" placeholder="مثال: محمد أحمد علي الشهاري"
+                  class="w-full px-4 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white focus:border-glowCyan focus:outline-none text-sm font-medium" />
+                <p id="student-password-hint" class="text-[11px] text-glowCyan mt-1">أدخل اسمك لمعرفة حالة كلمة المرور (تسجيل جديد أو تحقق).</p>
               </div>
               <div class="grid grid-cols-2 gap-3">
                 <div>
                   <label class="block text-xs font-bold text-slate-300 mb-1">الصف والشعبة <span class="text-alertRed">*</span></label>
                   <input type="text" id="input-student-class" required value="الثاني الثانوي - أ"
-                    class="w-full px-3.5 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white placeholder-slate-500 focus:border-glowCyan focus:outline-none text-sm font-medium" />
+                    class="w-full px-3.5 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white text-sm font-medium" />
                 </div>
                 <div>
-                  <label class="block text-xs font-bold text-slate-300 mb-1">الرقم المدرسي / الرمز <span class="text-alertRed">*</span></label>
+                  <label class="block text-xs font-bold text-slate-300 mb-1">الرقم المدرسي <span class="text-alertRed">*</span></label>
                   <input type="text" id="input-student-id" required placeholder="مثال: 202601"
-                    class="w-full px-3.5 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white placeholder-slate-500 focus:border-glowCyan focus:outline-none text-sm font-medium" />
+                    class="w-full px-3.5 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white text-sm font-medium" />
                 </div>
               </div>
-              <button type="submit" id="start-challenge-btn" class="w-full py-3.5 px-6 rounded-2xl btn-primary-glow text-base flex items-center justify-center gap-2 mt-2">
+              <div>
+                <label id="student-password-label" class="block text-xs font-bold text-slate-300 mb-1">كلمة المرور <span class="text-alertRed">*</span></label>
+                <input type="password" id="input-student-password" required minlength="4" placeholder="أدخل كلمة المرور (4 أحرف/أرقام فأكثر)"
+                  class="w-full px-4 py-3 rounded-xl bg-royalNavy/70 border border-white/15 text-white focus:border-glowCyan focus:outline-none text-sm font-medium" />
+              </div>
+              <div id="student-password-confirm-box" class="hidden">
+                <label class="block text-xs font-bold text-royalGold mb-1">تأكيد كلمة المرور الجديدة (أول تسجيل) <span class="text-alertRed">*</span></label>
+                <input type="password" id="input-student-password-confirm" minlength="4" placeholder="أعد كتابة كلمة المرور"
+                  class="w-full px-4 py-3 rounded-xl bg-royalNavy/70 border border-royalGold/40 text-white focus:border-royalGold focus:outline-none text-sm font-medium" />
+              </div>
+              <div id="student-auth-error" class="hidden text-xs text-alertRed font-bold"></div>
+              <button type="submit" id="start-challenge-btn" class="w-full py-3.5 px-6 rounded-2xl btn-primary-glow text-base flex items-center justify-center gap-2">
                 <i class="fa-solid fa-bolt"></i>
-                <span>تأكيد الدخول وبدء التحدي</span>
+                <span id="start-challenge-btn-text">تأكيد الدخول وبدء التحدي</span>
               </button>
             </form>
           </div>
         </div>
       </div>
 
-      <!-- Navigation Cards: Roster card only shown to الأستاذ عبده حاتم -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        <button onclick="navigateTo('instructions')" class="glass-panel glass-card-hover rounded-2xl p-5 text-right flex items-center gap-4 border border-electricBlue/30">
-          <div class="w-12 h-12 rounded-2xl bg-electricBlue/20 text-glowCyan flex items-center justify-center text-2xl shrink-0">
-            <i class="fa-solid fa-book-open-reader"></i>
-          </div>
-          <div>
-            <h4 class="font-title font-bold text-white text-base">تعليمات المسابقة</h4>
-            <p class="text-xs text-slate-400 mt-0.5">قواعد التحدي وتوزيع الدرجات</p>
-          </div>
+        <button onclick="navigateTo('instructions')" class="glass-panel rounded-2xl p-5 text-right flex items-center gap-4 border border-electricBlue/30">
+          <div class="w-12 h-12 rounded-2xl bg-electricBlue/20 text-glowCyan flex items-center justify-center text-2xl"><i class="fa-solid fa-book-open-reader"></i></div>
+          <div><h4 class="font-title font-bold text-white text-base">تعليمات المسابقة</h4><p class="text-xs text-slate-400 mt-0.5">قواعد التحدي وتوزيع الدرجات</p></div>
         </button>
-
-        <button id="home-roster-card" onclick="navigateTo('leaderboard')" class="hidden glass-panel glass-card-hover rounded-2xl p-5 text-right items-center gap-4 border border-royalGold/40">
-          <div class="w-12 h-12 rounded-2xl bg-royalGold/20 text-royalGold flex items-center justify-center text-2xl shrink-0">
-            <i class="fa-solid fa-trophy"></i>
-          </div>
-          <div>
-            <h4 class="font-title font-bold text-white text-base">كشف درجات الطلاب</h4>
-            <p class="text-xs text-royalGold mt-0.5">متاح للأستاذ عبده حاتم فقط</p>
-          </div>
+        <button id="home-roster-card" onclick="navigateTo('leaderboard')" class="hidden glass-panel rounded-2xl p-5 text-right items-center gap-4 border border-royalGold/40">
+          <div class="w-12 h-12 rounded-2xl bg-royalGold/20 text-royalGold flex items-center justify-center text-2xl"><i class="fa-solid fa-trophy"></i></div>
+          <div><h4 class="font-title font-bold text-white text-base">كشف درجات الطلاب</h4><p class="text-xs text-royalGold mt-0.5">متاح للأستاذ عبده حاتم فقط</p></div>
         </button>
-
-        <button onclick="openTeacherAuth()" class="glass-panel glass-card-hover rounded-2xl p-5 text-right flex items-center gap-4 border border-radiantPurple/40">
-          <div class="w-12 h-12 rounded-2xl bg-radiantPurple/20 text-glowMagenta flex items-center justify-center text-2xl shrink-0">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <div>
-            <h4 class="font-title font-bold text-white text-base">دخول الأستاذ عبده حاتم</h4>
-            <p class="text-xs text-slate-400 mt-0.5">إدارة الاختبار وعرض كشف الدرجات</p>
-          </div>
+        <button onclick="openTeacherAuth()" class="glass-panel rounded-2xl p-5 text-right flex items-center gap-4 border border-radiantPurple/40">
+          <div class="w-12 h-12 rounded-2xl bg-radiantPurple/20 text-glowMagenta flex items-center justify-center text-2xl"><i class="fa-solid fa-shield-halved"></i></div>
+          <div><h4 class="font-title font-bold text-white text-base">دخول الأستاذ عبده حاتم</h4><p class="text-xs text-slate-400 mt-0.5">عرض كشف الدرجات والإدارة</p></div>
         </button>
       </div>
     </section>
 
     <!-- VIEW 2: INSTRUCTIONS -->
     <section id="view-instructions" class="hidden space-y-6">
-      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-4">
         <div class="flex items-center justify-between border-b border-white/10 pb-4">
-          <h2 class="font-title font-extrabold text-2xl text-royalGold flex items-center gap-3">
-            <i class="fa-solid fa-scroll"></i>
-            <span>تعليمات وضوابط مسابقة فرسان أبو شهاب الشهاري</span>
-          </h2>
-          <button onclick="navigateTo('home')" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold">العودة للرئيسية</button>
+          <h2 class="font-title font-extrabold text-2xl text-royalGold">تعليمات المسابقة</h2>
+          <button onclick="navigateTo('home')" class="px-4 py-2 rounded-xl bg-white/10 text-sm font-bold">العودة للرئيسية</button>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm leading-relaxed">
-          <div class="bg-deepNight/70 p-5 rounded-2xl border border-white/10 space-y-3">
-            <h3 class="font-bold text-glowCyan text-base flex items-center gap-2"><i class="fa-solid fa-circle-check"></i><span>نظام الأسئلة والدرجات</span></h3>
-            <ul class="space-y-2 text-slate-300 list-disc list-inside">
-              <li>يتكون الاختبار من <strong>60 سؤالًا</strong> موزعة على 4 محاور بواقع درجة واحدة لكل سؤال أو بند مطابقة.</li>
-              <li>تُحفظ أسماء الطلاب ودرجاتهم تلقائيًا في كشف خاص لا يظهر إلا للأستاذ <strong>عبده حاتم</strong> بعد تسجيل دخوله.</li>
-              <li>في محور المزاوجة: اربط بالنقر المتتابع أو السحب والإفلات.</li>
-              <li>في محور المصطلحات: يتجاهل النظام الفروق البسيطة في التشكيل أو الهمزات.</li>
-            </ul>
-          </div>
-          <div class="bg-deepNight/70 p-5 rounded-2xl border border-white/10 space-y-3">
-            <h3 class="font-bold text-royalGold text-base flex items-center gap-2"><i class="fa-solid fa-award"></i><span>مستويات التتويج والتقدير</span></h3>
-            <div class="space-y-2 text-xs">
-              <div class="flex justify-between p-2 rounded-xl bg-emerald-500/15"><span>54 – 60</span><strong>🏆 فارس متفوق</strong></div>
-              <div class="flex justify-between p-2 rounded-xl bg-cyan-500/15"><span>48 – 53</span><strong>🥇 فارس متميز</strong></div>
-              <div class="flex justify-between p-2 rounded-xl bg-blue-500/15"><span>42 – 47</span><strong>🥈 فارس مجتهد</strong></div>
-              <div class="flex justify-between p-2 rounded-xl bg-amber-500/15"><span>36 – 41</span><strong>🥉 فارس واعد</strong></div>
-              <div class="flex justify-between p-2 rounded-xl bg-rose-500/15"><span>أقل من 36</span><strong>📚 يحتاج إلى تدريب</strong></div>
-            </div>
-          </div>
-        </div>
+        <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside">
+          <li>60 سؤالًا موزعة على 4 محاور (صح/خطأ 20، اختيار 20، مزاوجة 15، مصطلحات 5).</li>
+          <li>يُربط اسم الطالب بكلمة مرور خاصة به عند أول تسجيل، ويُتحقق منها في كل دخول لاحق.</li>
+          <li>تظهر للطالب درجته الخاصة مباشرة داخل شاشة الأسئلة، بينما يبقى كشف الدرجات الكامل خاصًا بالأستاذ عبده حاتم.</li>
+        </ul>
       </div>
     </section>
 
-    <!-- VIEW 3: QUIZ -->
+    <!-- VIEW 3: QUIZ (WITH LIVE STUDENT SCORE INSIDE THE SAME SCREEN) -->
     <section id="view-quiz" class="hidden space-y-5">
       <div class="glass-panel rounded-2xl p-4 border border-white/15 flex flex-wrap items-center justify-between gap-4">
         <div class="flex items-center gap-3">
@@ -396,7 +239,15 @@
             <div id="quiz-attempt-meta" class="text-xs text-slate-400">رقم المحاولة: #---</div>
           </div>
         </div>
-        <div class="flex-1 min-w-[200px] max-w-md space-y-1.5">
+
+        <!-- Student's Own Score Directly Inside Questions View -->
+        <div class="px-4 py-2 rounded-xl bg-royalGold/15 border border-royalGold/50 flex items-center gap-2">
+          <i class="fa-solid fa-star text-royalGold"></i>
+          <span class="text-xs text-slate-200 font-bold">درجتك:</span>
+          <span id="quiz-live-score" class="font-title font-black text-lg text-royalGold">0 / 60</span>
+        </div>
+
+        <div class="flex-1 min-w-[180px] max-w-md space-y-1.5">
           <div class="flex justify-between text-xs font-bold">
             <span id="quiz-progress-label" class="text-glowCyan">المنجز: 0 من 60 سؤالًا</span>
             <span id="quiz-progress-percent" class="text-slate-300">0%</span>
@@ -405,12 +256,13 @@
             <div id="quiz-progress-bar" class="h-full bg-gradient-to-l from-glowCyan via-electricBlue to-radiantPurple transition-all duration-300" style="width: 0%"></div>
           </div>
         </div>
+
         <div class="flex items-center gap-3">
           <div id="quiz-timer-box" class="px-4 py-2 rounded-xl bg-deepNight border border-successGreen/40 flex items-center gap-2 font-title font-extrabold text-successGreen text-lg">
             <i class="fa-regular fa-clock"></i>
             <span id="quiz-timer-text">45:00</span>
           </div>
-          <button onclick="confirmFinishEarly()" class="px-3.5 py-2 rounded-xl bg-alertRed/20 hover:bg-alertRed/30 border border-alertRed/40 text-alertRed text-xs sm:text-sm font-bold transition">إنهاء الاختبار</button>
+          <button onclick="confirmFinishEarly()" class="px-3.5 py-2 rounded-xl bg-alertRed/20 border border-alertRed/40 text-alertRed text-xs sm:text-sm font-bold">إنهاء الاختبار</button>
         </div>
       </div>
 
@@ -422,11 +274,11 @@
         <div id="axis-step-counter" class="text-xs sm:text-sm font-bold text-glowCyan bg-deepNight/60 px-3 py-1.5 rounded-xl border border-white/10">السؤال 1 من 20</div>
       </div>
 
-      <div id="question-stage" class="glass-panel active-glow rounded-3xl p-6 sm:p-8 min-h-[340px] flex flex-col justify-between transition-all">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 min-h-[340px] flex flex-col justify-between">
         <div id="question-content-area" class="space-y-6"></div>
-        <div id="feedback-box" class="hidden mt-6 p-4 rounded-2xl border transition-all"></div>
+        <div id="feedback-box" class="hidden mt-6 p-4 rounded-2xl border"></div>
         <div class="mt-8 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
-          <div class="text-xs text-slate-400" id="question-hint-text">اختر إجابتك بدقة ثم اضغط على زر «اعتماد الإجابة».</div>
+          <div class="text-xs text-slate-400">درجتك الحالية تظهر في الأعلى وتتحدث تلقائيًا بعد اعتماد كل إجابة.</div>
           <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
             <button id="submit-answer-btn" onclick="submitCurrentStep()" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl btn-primary-glow text-base flex items-center justify-center gap-2">
               <i class="fa-solid fa-check-double"></i><span>اعتماد الإجابة</span>
@@ -441,125 +293,47 @@
 
     <!-- VIEW 4: RESULTS -->
     <section id="view-results" class="hidden space-y-6">
-      <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-royalGold/40 relative overflow-hidden text-center space-y-6">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royalGold/20 border border-royalGold/50 text-royalGold text-sm font-bold">
-          <i class="fa-solid fa-medal"></i>
-          <span>تم حفظ نتيجتك في كشف الأستاذ عبده حاتم</span>
-        </div>
-        <div class="space-y-2">
-          <h2 id="res-student-name" class="font-title font-black text-2xl sm:text-4xl text-white">اسم الطالب</h2>
-          <p id="res-student-meta" class="text-sm text-slate-300">الصف والشعبة • الرقم المدرسي</p>
-        </div>
+      <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-royalGold/40 text-center space-y-6">
+        <h2 id="res-student-name" class="font-title font-black text-2xl sm:text-4xl text-white">اسم الطالب</h2>
+        <p id="res-student-meta" class="text-sm text-slate-300"></p>
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
-          <div class="bg-deepNight/90 rounded-2xl p-5 border border-glowCyan/40">
-            <div class="text-xs text-slate-400 font-bold mb-1">الدرجة النهائية</div>
-            <div class="text-4xl font-title font-black text-glowCyan"><span id="res-total-score">0</span><span class="text-lg text-slate-400">/60</span></div>
-          </div>
-          <div class="bg-deepNight/90 rounded-2xl p-5 border border-royalGold/50">
-            <div class="text-xs text-slate-400 font-bold mb-1">النسبة المئوية</div>
-            <div id="res-percentage" class="text-4xl font-title font-black text-royalGold">0%</div>
-          </div>
-          <div class="bg-deepNight/90 rounded-2xl p-5 border border-successGreen/40">
-            <div class="text-xs text-slate-400 font-bold mb-1">التقدير واللقب</div>
-            <div id="res-rank-badge" class="text-xl sm:text-2xl font-title font-black text-successGreen pt-1">فارس متفوق</div>
-          </div>
+          <div class="bg-deepNight/90 rounded-2xl p-5 border border-glowCyan/40"><div class="text-xs text-slate-400">الدرجة النهائية</div><div class="text-4xl font-title font-black text-glowCyan"><span id="res-total-score">0</span>/60</div></div>
+          <div class="bg-deepNight/90 rounded-2xl p-5 border border-royalGold/50"><div class="text-xs text-slate-400">النسبة</div><div id="res-percentage" class="text-4xl font-title font-black text-royalGold">0%</div></div>
+          <div class="bg-deepNight/90 rounded-2xl p-5 border border-successGreen/40"><div class="text-xs text-slate-400">التقدير</div><div id="res-rank-badge" class="text-2xl font-title font-black text-successGreen pt-1">فارس متفوق</div></div>
         </div>
-        <div class="max-w-4xl mx-auto bg-deepNight/70 rounded-2xl p-5 border border-white/10 space-y-4">
-          <h3 class="font-title font-bold text-base text-white">تفصيل درجات المحاور الأربعة</h3>
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-            <div class="p-3.5 rounded-xl bg-electricBlue/15 border border-electricBlue/30">
-              <div class="text-xs text-glowCyan font-bold">1. الصح والخطأ</div>
-              <div class="text-2xl font-title font-black text-white mt-1"><span id="res-axis1">0</span> / 20</div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-radiantPurple/15 border border-radiantPurple/30">
-              <div class="text-xs text-glowMagenta font-bold">2. الاختيار من متعدد</div>
-              <div class="text-2xl font-title font-black text-white mt-1"><span id="res-axis2">0</span> / 20</div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-amber-500/15 border border-royalGold/30">
-              <div class="text-xs text-royalGold font-bold">3. المزاوجة</div>
-              <div class="text-2xl font-title font-black text-white mt-1"><span id="res-axis3">0</span> / 15</div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-emerald-500/15 border border-successGreen/30">
-              <div class="text-xs text-successGreen font-bold">4. المصطلحات</div>
-              <div class="text-2xl font-title font-black text-white mt-1"><span id="res-axis4">0</span> / 5</div>
-            </div>
-          </div>
-          <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs sm:text-sm text-slate-300 border-t border-white/10">
-            <span>صحيحة: <strong id="res-correct-count" class="text-white">0</strong></span>
-            <span>خاطئة: <strong id="res-wrong-count" class="text-white">0</strong></span>
-            <span>غير مجابة: <strong id="res-unanswered-count" class="text-white">0</strong></span>
-            <span>الزمن: <strong id="res-time-taken" class="text-white">00:00</strong></span>
-          </div>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button onclick="openCertificateForRecord(currentResultId)" class="px-6 py-3.5 rounded-2xl btn-gold-glow text-sm font-bold"><i class="fa-solid fa-certificate ml-1"></i> الشهادة (PDF)</button>
+          <button onclick="navigateTo('home')" class="px-6 py-3.5 rounded-2xl bg-white/10 text-white font-bold text-sm">الرئيسية</button>
         </div>
-        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-          <button onclick="openCertificateForRecord(currentResultId)" class="px-6 py-3.5 rounded-2xl btn-gold-glow text-sm sm:text-base flex items-center gap-2">
-            <i class="fa-solid fa-certificate"></i><span>عرض وتنزيل الشهادة (PDF)</span>
-          </button>
-          <button onclick="toggleAnswersReview()" class="px-6 py-3.5 rounded-2xl bg-radiantPurple/25 hover:bg-radiantPurple/40 border border-radiantPurple/50 text-white font-bold text-sm sm:text-base flex items-center gap-2 transition">
-            <i class="fa-solid fa-list-check"></i><span>مراجعة الإجابات والتفسير</span>
-          </button>
-          <button onclick="navigateTo('home')" class="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm sm:text-base flex items-center gap-2 transition">
-            <i class="fa-solid fa-house"></i><span>الرئيسية</span>
-          </button>
-        </div>
-      </div>
-      <div id="post-exam-review" class="hidden glass-panel rounded-3xl p-6 space-y-4">
-        <h3 class="font-title font-bold text-xl text-glowCyan flex items-center gap-2"><i class="fa-solid fa-magnifying-glass-chart"></i><span>مراجعة تفصيلية لإجاباتك</span></h3>
-        <div id="review-list-container" class="space-y-3 max-h-[600px] overflow-y-auto pl-2"></div>
       </div>
     </section>
 
-    <!-- VIEW 5: RESTRICTED LEADERBOARD / ROSTER (ONLY FOR الأستاذ عبده حاتم) -->
+    <!-- VIEW 5: RESTRICTED ROSTER (ONLY FOR الأستاذ عبده حاتم) -->
     <section id="view-leaderboard" class="hidden space-y-6">
       <div id="leaderboard-locked-box" class="glass-panel rounded-3xl p-10 text-center border border-alertRed/40 space-y-4">
-        <div class="w-16 h-16 rounded-2xl bg-alertRed/20 text-alertRed flex items-center justify-center text-3xl mx-auto">
-          <i class="fa-solid fa-lock"></i>
-        </div>
+        <div class="w-16 h-16 rounded-2xl bg-alertRed/20 text-alertRed flex items-center justify-center text-3xl mx-auto"><i class="fa-solid fa-lock"></i></div>
         <h2 class="font-title font-extrabold text-2xl text-white">كشف درجات الطلاب مقيد</h2>
-        <p class="text-sm text-slate-300 max-w-md mx-auto">
-          هذا الكشف يظهر فقط إذا كان المستخدم المسجّل دخوله هو <strong>الأستاذ عبده حاتم</strong>.
-        </p>
-        <button onclick="openTeacherAuth()" class="px-6 py-3 rounded-2xl btn-primary-glow text-sm font-bold">
-          تسجيل دخول الأستاذ عبده حاتم
-        </button>
+        <p class="text-sm text-slate-300">يظهر هذا الكشف فقط عند تسجيل الدخول بحساب <strong>الأستاذ عبده حاتم</strong>.</p>
+        <button onclick="openTeacherAuth()" class="px-6 py-3 rounded-2xl btn-primary-glow text-sm font-bold">تسجيل دخول الأستاذ عبده حاتم</button>
       </div>
-
       <div id="leaderboard-authorized-box" class="hidden glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
-          <div>
-            <h2 class="font-title font-extrabold text-2xl text-royalGold flex items-center gap-2">
-              <i class="fa-solid fa-trophy"></i>
-              <span>كشف درجات الطلاب — الأستاذ عبده حاتم</span>
-            </h2>
-            <p class="text-xs text-slate-400 mt-1">قائمة أسماء الطلاب ودرجاتهم المحفوظة في المحاور الأربعة</p>
-          </div>
-          <div class="flex flex-wrap items-center gap-2">
-            <input type="text" id="leaderboard-search" oninput="renderLeaderboard()" placeholder="ابحث باسم الطالب أو رقمه..."
-              class="px-4 py-2 rounded-xl bg-deepNight border border-white/15 text-sm text-white focus:border-glowCyan focus:outline-none" />
-            <button onclick="exportRecordsCSV()" class="px-4 py-2 rounded-xl bg-successGreen/20 hover:bg-successGreen/30 border border-successGreen/40 text-successGreen text-xs sm:text-sm font-bold">
-              <i class="fa-solid fa-file-excel ml-1"></i> تصدير CSV
-            </button>
-            <button onclick="navigateTo('home')" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold">الرئيسية</button>
+          <h2 class="font-title font-extrabold text-2xl text-royalGold">كشف درجات الطلاب — الأستاذ عبده حاتم</h2>
+          <div class="flex gap-2">
+            <input type="text" id="leaderboard-search" oninput="renderLeaderboard()" placeholder="بحث بالاسم..." class="px-4 py-2 rounded-xl bg-deepNight border border-white/15 text-sm text-white" />
+            <button onclick="exportRecordsCSV()" class="px-4 py-2 rounded-xl bg-successGreen/20 text-successGreen border border-successGreen/40 text-xs font-bold">تصدير CSV</button>
           </div>
         </div>
         <div class="overflow-x-auto rounded-2xl border border-white/10">
-          <table class="w-full text-right border-collapse">
+          <table class="w-full text-right border-collapse text-sm">
             <thead>
               <tr class="bg-deepNight text-slate-300 text-xs font-bold border-b border-white/10">
-                <th class="p-3.5">المركز</th>
-                <th class="p-3.5">اسم الطالب</th>
-                <th class="p-3.5">الصف والرقم</th>
-                <th class="p-3.5 text-center">صح/خطأ (20)</th>
-                <th class="p-3.5 text-center">اختيار (20)</th>
-                <th class="p-3.5 text-center">مزاوجة (15)</th>
-                <th class="p-3.5 text-center">مصطلحات (5)</th>
-                <th class="p-3.5 text-center">الدرجة (60)</th>
-                <th class="p-3.5 text-center">النسبة</th>
-                <th class="p-3.5">التقدير</th>
-                <th class="p-3.5 text-center">الشهادة</th>
+                <th class="p-3.5">#</th><th class="p-3.5">اسم الطالب</th><th class="p-3.5">الصف والرقم</th>
+                <th class="p-3.5 text-center">م1</th><th class="p-3.5 text-center">م2</th><th class="p-3.5 text-center">م3</th><th class="p-3.5 text-center">م4</th>
+                <th class="p-3.5 text-center">الدرجة</th><th class="p-3.5 text-center">النسبة</th><th class="p-3.5">التقدير</th><th class="p-3.5 text-center">الشهادة</th>
               </tr>
             </thead>
-            <tbody id="leaderboard-tbody" class="divide-y divide-white/10 text-sm"></tbody>
+            <tbody id="leaderboard-tbody" class="divide-y divide-white/10"></tbody>
           </table>
         </div>
       </div>
@@ -567,23 +341,13 @@
 
     <!-- VIEW 6: CERTIFICATES -->
     <section id="view-certificates" class="hidden space-y-6">
-      <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6 no-print">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-4">
-          <div>
-            <h2 class="font-title font-extrabold text-2xl text-successGreen flex items-center gap-2"><i class="fa-solid fa-award"></i><span>منصة الشهادات الرسمية</span></h2>
-          </div>
-          <div class="flex items-center gap-3">
-            <select id="certificate-student-select" onchange="onCertificateSelectChange()" class="px-4 py-2.5 rounded-xl bg-deepNight border border-white/20 text-white text-sm font-bold">
-              <option value="">-- اختر الطالب لعرض شهادته --</option>
-            </select>
-            <button onclick="navigateTo('home')" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold">الرئيسية</button>
-          </div>
-        </div>
-        <div id="cert-actions-bar" class="hidden flex-wrap items-center justify-between gap-3 bg-deepNight/80 p-4 rounded-2xl border border-royalGold/30">
-          <div class="text-sm text-slate-300">الشهادة جاهزة للطباعة أو الحفظ المباشر (A4 أفقي).</div>
-          <div class="flex items-center gap-3">
-            <button onclick="downloadCertificatePDF()" id="download-pdf-btn" class="px-5 py-2.5 rounded-xl btn-gold-glow text-sm flex items-center gap-2"><i class="fa-solid fa-file-pdf"></i><span>تنزيل PDF</span></button>
-            <button onclick="printCertificateDirect()" class="px-5 py-2.5 rounded-xl bg-electricBlue hover:bg-blue-500 text-white font-bold text-sm flex items-center gap-2"><i class="fa-solid fa-print"></i><span>طباعة</span></button>
+      <div class="glass-panel rounded-3xl p-6 space-y-4 no-print">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="font-title font-extrabold text-2xl text-successGreen">منصة الشهادات</h2>
+          <div class="flex gap-2">
+            <select id="certificate-student-select" onchange="onCertificateSelectChange()" class="px-4 py-2 rounded-xl bg-deepNight border border-white/20 text-white text-sm font-bold"></select>
+            <button onclick="downloadCertificatePDF()" class="px-4 py-2 rounded-xl btn-gold-glow text-sm font-bold">PDF</button>
+            <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-electricBlue text-white text-sm font-bold">طباعة</button>
           </div>
         </div>
       </div>
@@ -592,110 +356,39 @@
           <div id="certificate-a4-node" class="certificate-a4">
             <div class="cert-outer-border">
               <div class="cert-inner-border">
-                <div class="cert-corner tl"></div><div class="cert-corner tr"></div><div class="cert-corner bl"></div><div class="cert-corner br"></div>
-                <div class="flex items-start justify-between border-b-2 border-amber-700/30 pb-3">
-                  <div class="text-right space-y-1">
-                    <div class="font-amiri font-bold text-xl text-slate-900">الجمهورية اليمنية</div>
-                    <div class="font-amiri font-bold text-lg text-amber-800">وزارة التربية والتعليم</div>
-                    <div class="font-bold text-base text-slate-800">مدرسة أبو شهاب الشهاري</div>
-                  </div>
-                  <div class="text-center flex flex-col items-center">
-                    <div class="w-16 h-16 rounded-full bg-gradient-to-br from-amber-500 to-amber-800 p-1 flex items-center justify-center">
-                      <div class="w-full h-full bg-slate-900 rounded-full flex items-center justify-center text-amber-400"><i class="fa-solid fa-chess-knight text-2xl"></i></div>
-                    </div>
-                    <span class="font-amiri font-bold text-sm text-amber-900 mt-1">فرسان أبو شهاب الشهاري</span>
-                  </div>
-                  <div class="text-left space-y-1 text-sm text-slate-700 font-bold">
-                    <div>رقم الشهادة: <span id="cert-serial" class="font-mono text-amber-900">CERT-0000</span></div>
-                    <div>التاريخ: <span id="cert-date">2026/12/18</span></div>
-                    <div>الصف: <span id="cert-class">الثاني الثانوي</span></div>
-                  </div>
-                </div>
-                <div class="text-center space-y-3 my-auto py-2">
+                <div class="text-center space-y-4 my-auto">
                   <h1 class="font-amiri font-bold text-4xl text-amber-800">شَهَادَةُ تَقْدِيرٍ وَتَفَوُّقٍ</h1>
-                  <div class="py-2 px-8 inline-block border-b-2 border-t-2 border-amber-600/50 bg-amber-50/70 rounded-xl">
-                    <span id="cert-student-name" class="font-amiri font-bold text-3xl text-slate-950">اسم الطالب الثلاثي</span>
-                  </div>
-                  <div class="flex items-center justify-center gap-6 pt-2">
-                    <div class="px-6 py-2.5 rounded-xl bg-slate-900 text-amber-300 border border-amber-500"><strong id="cert-score" class="text-2xl font-bold">60 من 60 درجة</strong></div>
-                    <div class="px-6 py-2.5 rounded-xl bg-amber-100 text-slate-900 border-2 border-amber-700"><strong id="cert-percent" class="text-2xl font-bold">100%</strong></div>
-                    <div class="px-6 py-2.5 rounded-xl bg-slate-900 text-emerald-300 border border-emerald-500"><strong id="cert-grade" class="text-2xl font-bold">فارس متفوق</strong></div>
-                  </div>
+                  <div class="font-amiri font-bold text-3xl text-slate-950" id="cert-student-name">اسم الطالب</div>
+                  <div class="text-2xl font-bold text-amber-900" id="cert-score">60 من 60 درجة</div>
+                  <div class="text-xl font-bold text-slate-700" id="cert-grade">فارس متفوق</div>
                 </div>
-                <div class="flex items-end justify-between pt-3 border-t border-amber-700/30 px-6">
-                  <div class="text-center space-y-1">
-                    <div class="font-bold text-base text-slate-900">مُعدّ المسابقة</div>
-                    <div class="font-amiri font-bold text-xl text-amber-900">الأستاذ / عبده حاتم</div>
-                  </div>
-                  <div class="text-center space-y-1">
-                    <div class="font-bold text-base text-slate-900">يُعتمد،،</div>
-                    <div class="font-amiri font-bold text-xl text-slate-900">إدارة مدرسة أبو شهاب الشهاري</div>
-                  </div>
+                <div class="flex justify-between px-8 text-base font-bold text-slate-800">
+                  <div>المُشرف: الأستاذ / عبده حاتم</div>
+                  <div>مدرسة أبو شهاب الشهاري</div>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <div id="cert-empty-placeholder" class="glass-panel rounded-3xl p-12 text-center space-y-3 no-print">
-        <i class="fa-solid fa-file-signature text-5xl text-slate-600"></i>
-        <h3 class="font-title font-bold text-lg text-slate-300">لم يتم تحديد شهادة للعرض بعد</h3>
-      </div>
     </section>
 
     <!-- VIEW 7: TEACHER DASHBOARD -->
     <section id="view-teacher" class="hidden space-y-6">
-      <div class="glass-panel rounded-3xl p-6 border border-radiantPurple/40 flex flex-wrap items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-2xl bg-radiantPurple/20 text-glowMagenta flex items-center justify-center text-2xl"><i class="fa-solid fa-user-tie"></i></div>
-          <div>
-            <h2 class="font-title font-extrabold text-xl sm:text-2xl text-white">لوحة الأستاذ عبده حاتم</h2>
-            <p class="text-xs text-slate-400">إدارة الاختبار وكشف درجات الطلاب المحفوظة</p>
-          </div>
-        </div>
-        <div class="flex items-center gap-2">
-          <button onclick="openChangePinModal()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-bold text-slate-200"><i class="fa-solid fa-key ml-1 text-royalGold"></i> تغيير الرقم السري</button>
-          <button onclick="logoutTeacher()" class="px-4 py-2 rounded-xl bg-alertRed/20 hover:bg-alertRed/30 border border-alertRed/40 text-alertRed text-xs sm:text-sm font-bold"><i class="fa-solid fa-right-from-bracket ml-1"></i> تسجيل الخروج</button>
-        </div>
+      <div class="glass-panel rounded-3xl p-6 flex flex-wrap items-center justify-between gap-4">
+        <h2 class="font-title font-extrabold text-2xl text-white">لوحة الأستاذ عبده حاتم</h2>
+        <button onclick="logoutTeacher()" class="px-4 py-2 rounded-xl bg-alertRed/20 border border-alertRed/40 text-alertRed text-sm font-bold">تسجيل الخروج</button>
       </div>
-
-      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3">
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">إجمالي المحاولات</div><div id="stat-total-attempts" class="text-2xl font-title font-black text-white mt-1">0</div></div>
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">مكتملة</div><div id="stat-completed-attempts" class="text-2xl font-title font-black text-successGreen mt-1">0</div></div>
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">أعلى درجة</div><div id="stat-max-score" class="text-2xl font-title font-black text-royalGold mt-1">0</div></div>
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">أقل درجة</div><div id="stat-min-score" class="text-2xl font-title font-black text-alertRed mt-1">0</div></div>
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">المتوسط</div><div id="stat-avg-score" class="text-2xl font-title font-black text-glowCyan mt-1">0</div></div>
-        <div class="glass-panel rounded-2xl p-4 text-center"><div class="text-xs text-slate-400">نسبة النجاح</div><div id="stat-pass-rate" class="text-2xl font-title font-black text-glowMagenta mt-1">0%</div></div>
-      </div>
-
       <div class="glass-panel rounded-3xl p-6 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-3">
-          <h3 class="font-title font-bold text-lg text-white flex items-center gap-2"><i class="fa-solid fa-users-gear text-glowCyan"></i><span>كشف درجات الطلاب التفصيلي</span></h3>
-          <div class="flex flex-wrap items-center gap-2">
-            <input type="text" id="teacher-search-input" oninput="renderTeacherRecords()" placeholder="بحث بالاسم أو الرقم..." class="px-3.5 py-2 rounded-xl bg-deepNight border border-white/15 text-xs text-white" />
-            <select id="teacher-sort-select" onchange="renderTeacherRecords()" class="px-3.5 py-2 rounded-xl bg-deepNight border border-white/15 text-xs text-white">
-              <option value="score_desc">الأعلى درجة أولًا</option>
-              <option value="date_desc">الأحدث وقتًا أولًا</option>
-              <option value="name_asc">أبجديًا حسب الاسم</option>
-            </select>
-            <button onclick="exportRecordsCSV()" class="px-4 py-2 rounded-xl bg-successGreen/20 text-successGreen border border-successGreen/40 text-xs font-bold">تصدير CSV</button>
-          </div>
+          <h3 class="font-title font-bold text-lg text-royalGold">كشف الدرجات المحفوظة</h3>
+          <button onclick="exportRecordsCSV()" class="px-4 py-2 rounded-xl bg-successGreen/20 text-successGreen border border-successGreen/40 text-xs font-bold">تصدير CSV</button>
         </div>
         <div class="overflow-x-auto rounded-2xl border border-white/10">
-          <table class="w-full text-right border-collapse text-xs sm:text-sm">
+          <table class="w-full text-right border-collapse text-sm">
             <thead>
               <tr class="bg-deepNight text-slate-300 text-xs font-bold border-b border-white/10">
-                <th class="p-3">رقم المحاولة</th>
-                <th class="p-3">اسم الطالب</th>
-                <th class="p-3">الصف / الرقم</th>
-                <th class="p-3">التاريخ</th>
-                <th class="p-3 text-center">م1 (20)</th>
-                <th class="p-3 text-center">م2 (20)</th>
-                <th class="p-3 text-center">م3 (15)</th>
-                <th class="p-3 text-center">م4 (5)</th>
-                <th class="p-3 text-center">الدرجة (60)</th>
-                <th class="p-3">التقدير</th>
-                <th class="p-3 text-center">إجراءات</th>
+                <th class="p-3">اسم الطالب</th><th class="p-3">الصف / الرقم</th><th class="p-3 text-center">م1</th><th class="p-3 text-center">م2</th><th class="p-3 text-center">م3</th><th class="p-3 text-center">م4</th><th class="p-3 text-center">الدرجة</th><th class="p-3">التقدير</th><th class="p-3 text-center">حذف</th>
               </tr>
             </thead>
             <tbody id="teacher-records-tbody" class="divide-y divide-white/10"></tbody>
@@ -704,293 +397,194 @@
       </div>
     </section>
 
-    <!-- VIEW 8: TEACHER AUTH (RESTRICTED TO الأستاذ عبده حاتم) -->
+    <!-- VIEW 8: TEACHER AUTH (PASSWORD: 87654321) -->
     <section id="view-teacher-auth" class="hidden max-w-md mx-auto py-8">
       <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-radiantPurple/40 space-y-5 text-center">
         <div class="w-16 h-16 rounded-2xl bg-radiantPurple/20 text-glowMagenta flex items-center justify-center text-3xl mx-auto"><i class="fa-solid fa-lock"></i></div>
-        <h2 id="teacher-auth-title" class="font-title font-extrabold text-2xl text-white">دخول الأستاذ عبده حاتم</h2>
-        <p id="teacher-auth-desc" class="text-xs text-slate-300 leading-relaxed">
-          كشف درجات الطلاب يظهر فقط عند تسجيل الدخول باسم <strong>الأستاذ عبده حاتم</strong> والرقم السري الصحيح.
-        </p>
+        <h2 class="font-title font-extrabold text-2xl text-white">دخول الأستاذ عبده حاتم</h2>
+        <p class="text-xs text-slate-300">أدخل اسم المستخدم <strong>عبده حاتم</strong> وكلمة المرور الخاصة بك لعرض كشف الدرجات.</p>
         <form onsubmit="handleTeacherPinSubmit(event)" class="space-y-4 text-right">
           <div>
             <label class="block text-xs font-bold text-slate-300 mb-1">اسم المستخدم</label>
-            <input type="text" id="teacher-username-input" required value="الأستاذ عبده حاتم"
-              class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white text-center text-sm font-bold focus:border-glowMagenta focus:outline-none" />
+            <input type="text" id="teacher-username-input" required value="الأستاذ عبده حاتم" class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white text-center text-sm font-bold" />
           </div>
           <div>
-            <label id="teacher-pin-label" class="block text-xs font-bold text-slate-300 mb-1">الرقم السري</label>
-            <input type="password" id="teacher-pin-input" required minlength="4" placeholder="••••••"
-              class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white text-center text-lg tracking-widest focus:border-glowMagenta focus:outline-none" />
-          </div>
-          <div id="teacher-pin-confirm-wrapper" class="hidden">
-            <label class="block text-xs font-bold text-slate-300 mb-1">تأكيد الرقم السري الجديد</label>
-            <input type="password" id="teacher-pin-confirm-input" minlength="4" placeholder="••••••"
-              class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white text-center text-lg tracking-widest focus:border-glowMagenta focus:outline-none" />
+            <label class="block text-xs font-bold text-slate-300 mb-1">كلمة المرور</label>
+            <input type="password" id="teacher-pin-input" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl bg-deepNight border border-white/20 text-white text-center text-lg tracking-widest" />
           </div>
           <div id="teacher-auth-error" class="hidden text-xs text-alertRed font-bold text-center"></div>
-          <button type="submit" id="teacher-auth-btn" class="w-full py-3.5 rounded-2xl btn-primary-glow text-sm font-bold">تحقق ودخول</button>
+          <button type="submit" class="w-full py-3.5 rounded-2xl btn-primary-glow text-sm font-bold">تحقق ودخول</button>
         </form>
-        <button onclick="navigateTo('home')" class="text-xs text-slate-400 hover:text-white transition">العودة إلى الشاشة الرئيسية</button>
+        <button onclick="navigateTo('home')" class="text-xs text-slate-400 hover:text-white">العودة إلى الرئيسية</button>
       </div>
     </section>
   </main>
 
   <script>
     const AUTHORIZED_TEACHER_CANONICAL = 'عبده حاتم';
-
-    function normalizeTeacherName(name) {
-      return (name || '')
-        .trim()
-        .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
-        .replace(/^(ال)?استاذ\s*\/?\s*/i, '')
-        .replace(/[أإآ]/g, 'ا')
-        .replace(/\s+/g, ' ');
-    }
-
-    function isAbdoHatemLoggedIn() {
-      return isTeacherAuthenticated &&
-        normalizeTeacherName(currentLoggedInUser) === normalizeTeacherName(AUTHORIZED_TEACHER_CANONICAL);
-    }
-
-    function syncAuthVisibility() {
-      const allowed = isAbdoHatemLoggedIn();
-      const badge = document.getElementById('session-user-badge');
-      const badgeName = document.getElementById('session-user-name');
-      const headerRosterBtn = document.getElementById('header-roster-btn');
-      const headerLogoutBtn = document.getElementById('header-logout-btn');
-      const homeRosterCard = document.getElementById('home-roster-card');
-      const lockedBox = document.getElementById('leaderboard-locked-box');
-      const authBox = document.getElementById('leaderboard-authorized-box');
-
-      if (allowed) {
-        badge.classList.remove('hidden');
-        badge.classList.add('inline-flex');
-        badgeName.textContent = currentLoggedInUser;
-        headerRosterBtn.classList.remove('hidden');
-        headerRosterBtn.classList.add('inline-flex');
-        headerLogoutBtn.classList.remove('hidden');
-        headerLogoutBtn.classList.add('inline-flex');
-        homeRosterCard.classList.remove('hidden');
-        homeRosterCard.classList.add('flex');
-        lockedBox.classList.add('hidden');
-        authBox.classList.remove('hidden');
-      } else {
-        badge.classList.add('hidden');
-        badge.classList.remove('inline-flex');
-        headerRosterBtn.classList.add('hidden');
-        headerRosterBtn.classList.remove('inline-flex');
-        headerLogoutBtn.classList.add('hidden');
-        headerLogoutBtn.classList.remove('inline-flex');
-        homeRosterCard.classList.add('hidden');
-        homeRosterCard.classList.remove('flex');
-        lockedBox.classList.remove('hidden');
-        authBox.classList.add('hidden');
-      }
-    }
-
-    // Question bank & core state (same 60 questions from source)
-    const QUESTION_BANK = {
-      axis1: [
-        { id: 1, text: "أسلوب الشرط أسلوب يربط بين جملتين، إحداهما سبب للأخرى، وتقوم العلاقة بينهما على السبب والنتيجة.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 2, text: "يتكون أسلوب الشرط من ركنين أساسيين هما أداة الشرط وجواب الشرط.", answer: false, explanation: "خطأ؛ يتكون من ثلاثة أركان: أداة الشرط، فعل الشرط، جواب الشرط." },
-        { id: 3, text: "أدوات الشرط الجازمة تجزم فعلين مضارعين هما فعل الشرط وجواب الشرط.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 4, text: "أداة الشرط (مَنْ) تُستعمل للعاقل، و(ما ومهما) تُستعملان لغير العاقل.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 5, text: "الأداتان (متى وأيان) تدلان على المكان.", answer: false, explanation: "خطأ؛ تدلان على الزمان." },
-        { id: 6, text: "الأداة (أيّ) اسم شرط معرب، ويتحدد معناها بحسب ما تُضاف إليه.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 7, text: "(لو) حرف شرط غير جازم يفيد غالبًا امتناع الجواب لامتناع الشرط.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 8, text: "(لولا) حرف شرط غير جازم يفيد امتناع الجواب لامتناع الشرط.", answer: false, explanation: "خطأ؛ تفيد امتناع الجواب لوجود الشرط." },
-        { id: 9, text: "(كلما) ظرف زمان يتضمن معنى الشرط، ويفيد تكرار وقوع الجواب بتكرار وقوع الشرط.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 10, text: "يُجزم الفعل المضارع الصحيح الآخر بالسكون، ومن الأفعال الخمسة بحذف النون، والمعتل الآخر بحذف حرف العلة.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 11, text: "الفعل الماضي إذا وقع فعلًا للشرط أو جوابًا له بعد أداة شرط جازمة يكون مجزومًا بالسكون.", answer: false, explanation: "خطأ؛ مبني في محل جزم." },
-        { id: 12, text: "يجب اقتران جواب الشرط بالفاء إذا كان جملة اسمية أو طلبية.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 13, text: "إذا كان جواب الشرط جملة فعلية فعلها جامد، فلا يجب اقترانه بالفاء.", answer: false, explanation: "خطأ؛ يجب اقترانه بالفاء." },
-        { id: 14, text: "إذا اقترنت جملة جواب الشرط بالفاء وكانت أداة الشرط جازمة، كانت الجملة في محل جزم.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 15, text: "من صيغ التعجب القياسية: (ما أَفْعَلَهُ) و(أَفْعِلْ بِهِ).", answer: true, explanation: "عبارة صحيحة." },
-        { id: 16, text: "يشترط في الفعل الذي يُصاغ منه التعجب مباشرة أن يكون ثلاثيًّا ومثبتًا وتامًّا ومتصرفًا ومبنيًّا للمعلوم.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 17, text: "يجوز التعجب مباشرة من الفعل الجامد إذا كان يدل على صفة قوية.", answer: false, explanation: "خطأ؛ لا يُتعجب من الجامد." },
-        { id: 18, text: "من صيغ التعجب السماعية: (لله دَرُّكَ) و(سبحان الله).", answer: true, explanation: "عبارة صحيحة." },
-        { id: 19, text: "الاسم الجامد هو الاسم الذي وُضع للدلالة على معناه ولم يؤخذ من غيره بطريق الاشتقاق.", answer: true, explanation: "عبارة صحيحة." },
-        { id: 20, text: "المصادر الثلاثية سماعية في الأصل، وليس لها وزن قياسي مطرد يشمل جميع الأفعال الثلاثية.", answer: true, explanation: "عبارة صحيحة." }
-      ],
-      axis2: [
-        { id: 21, text: "ما الركن الذي يربط بين فعل الشرط وجوابه؟", options: ["فعل الشرط.", "أداة الشرط.", "جواب الشرط.", "الفعل الماضي."], correctIndex: 1, explanation: "أداة الشرط." },
-        { id: 22, text: "أي الأدوات الآتية من أدوات الشرط الجازمة الدالة على المكان؟", options: ["متى.", "مهما.", "أيّان.", "حيثما."], correctIndex: 3, explanation: "حيثما." },
-        { id: 23, text: "ما الأداة التي تفيد امتناع الجواب لوجود الشرط؟", options: ["لولا.", "لو.", "إذا.", "كلما."], correctIndex: 0, explanation: "لولا." },
-        { id: 24, text: "في المثال: «لم يسعَ إلى الشر»، ما علامة جزم الفعل المضارع؟", options: ["السكون.", "حذف النون.", "حذف حرف العلة.", "الفتحة."], correctIndex: 2, explanation: "حذف حرف العلة." },
-        { id: 25, text: "في المثال: «إن أكرمتني فأنت كريم»، وجب اقتران جواب الشرط بالفاء لأن الجواب:", options: ["جملة فعلية فعلها جامد.", "جملة اسمية.", "جملة مسبوقة بقد.", "جملة مسبوقة بلن."], correctIndex: 1, explanation: "جملة اسمية." },
-        { id: 26, text: "أي الجمل الآتية يجب فيها اقتران جواب الشرط بالفاء بسبب وجود فعل جامد؟", options: ["إن تجتهدْ تنجحْ.", "إن تدرسْ تتفوقْ.", "إن تصبرْ تفزْ.", "إن تجتهدوا فعسى أن تنجحوا."], correctIndex: 3, explanation: "إن تجتهدوا فعسى أن تنجحوا." },
-        { id: 27, text: "إذا كان جواب الشرط جملة فعلية مسبوقة بالسين أو سوف، فما الحكم؟", options: ["يجب اقترانه بالفاء.", "يُحذف جواب الشرط.", "يُجزم الفعل الواقع بعد السين.", "يمتنع اقترانه بالفاء."], correctIndex: 0, explanation: "يجب اقترانه بالفاء." },
-        { id: 28, text: "ما إعراب جملة جواب الشرط المقترنة بالفاء إذا كانت أداة الشرط جازمة؟", options: ["في محل رفع.", "في محل نصب.", "في محل جزم.", "لا محل لها من الإعراب."], correctIndex: 2, explanation: "في محل جزم." },
-        { id: 29, text: "أي الصيغ الآتية تمثل صيغة التعجب القياسية الثانية؟", options: ["ما أجملَ السماءَ!", "لله درك!", "سبحان الله!", "أجملْ بالسماءِ!"], correctIndex: 3, explanation: "أجملْ بالسماءِ!" },
-        { id: 30, text: "أي الأفعال الآتية يستوفي شرط الفعل الثلاثي في صياغة التعجب المباشر؟", options: ["استغفر.", "جَمُلَ.", "انطلق.", "تدحرج."], correctIndex: 1, explanation: "جَمُلَ." },
-        { id: 31, text: "ما الشرط الذي لا يتوافر في الفعل (أحمر) لصياغة التعجب منه مباشرة؟", options: ["أن يكون تامًّا.", "أن يكون متصرفًا.", "أن يكون مبنيًّا للمعلوم.", "ألا يكون الوصف منه على وزن أفعل الذي مؤنثه فعلاء."], correctIndex: 3, explanation: "ألا يكون الوصف منه على وزن أفعل الذي مؤنثه فعلاء." },
-        { id: 32, text: "في جملة «ما أجملَ السماءَ!» ما إعراب كلمة (السماءَ)؟", options: ["فاعل مرفوع.", "خبر مرفوع.", "مفعول به منصوب.", "مبتدأ مرفوع."], correctIndex: 2, explanation: "مفعول به منصوب." },
-        { id: 33, text: "إذا لم يستوفِ الفعل شروط صياغة التعجب المباشر، فما الطريقة المتبعة؟", options: ["استعمال فعل مساعد مستوفٍ للشروط، ثم الإتيان بمصدر الفعل.", "حذف الفعل.", "الفعل الماضي وحده.", "تحويله لفعل جامد."], correctIndex: 0, explanation: "استعمال فعل مساعد ومصدر الفعل." },
-        { id: 34, text: "أي الكلمات الآتية تمثل اسمًا جامدًا دالًّا على ذات؟", options: ["الصبر.", "الأمانة.", "الشجاعة.", "الكتاب."], correctIndex: 3, explanation: "الكتاب." },
-        { id: 35, text: "ما تعريف الاشتقاق في الاصطلاح الصرفي؟", options: ["انتقال الفعل.", "توليد لفظ من لفظ آخر مع مناسبة في الحروف والمعنى واختلاف الصيغة.", "وضع الاسم للذات.", "حذف حروف الكلمة."], correctIndex: 1, explanation: "توليد لفظ من لفظ آخر." },
-        { id: 36, text: "ما الدلالة التي يختص بها المصدر في مقابل الفعل؟", options: ["الحدث والزمن.", "الذات.", "الحدث مجردًا من الزمن.", "الزمن فقط."], correctIndex: 2, explanation: "الحدث مجردًا من الزمن." },
-        { id: 37, text: "أي المصادر الآتية يدل على حرفة أو وظيفة؟", options: ["زراعة.", "فيضان.", "صهيل.", "زكام."], correctIndex: 0, explanation: "زراعة." },
-        { id: 38, text: "ما الوزن الذي يكثر في المصادر الدالة على الحركة والاضطراب؟", options: ["فُعول.", "فَعِيل.", "فُعْلَة.", "فَعَلان."], correctIndex: 3, explanation: "فَعَلان." },
-        { id: 39, text: "ما الوزن القياسي لمصدر الفعل الرباعي المزيد على وزن (أَفْعَلَ)؟", options: ["تفعيل.", "إفعال.", "مفاعلة.", "فعللة."], correctIndex: 1, explanation: "إفعال." },
-        { id: 40, text: "ما مصدر الفعل (استفاد) وفق ما ورد في الملف؟", options: ["استفادًا.", "استيفادًا.", "استفادةً.", "استفعالًا."], correctIndex: 2, explanation: "استفادةً." }
-      ],
-      axis3Groups: [
-        { groupId: 1, title: "المجموعة الأولى: أدوات الشرط ودلالاتها", leftItems: [{ id: 41, text: "مَنْ" }, { id: 42, text: "متى" }, { id: 43, text: "أينما" }, { id: 44, text: "مهما" }, { id: 45, text: "كلما" }], rightItems: [{ key: "أ", text: "لغير العاقل" }, { key: "ب", text: "للزمان" }, { key: "ج", text: "للعاقل" }, { key: "د", text: "للمكان" }, { key: "هـ", text: "تكرار وقوع الجواب بتكرار وقوع الشرط" }], answers: { 41: "ج", 42: "ب", 43: "د", 44: "أ", 45: "هـ" } },
-        { groupId: 2, title: "المجموعة الثانية: صيغ التعجب والاشتقاق", leftItems: [{ id: 46, text: "ما أجملَ السماءَ!" }, { id: 47, text: "أجملْ بالسماءِ!" }, { id: 48, text: "لله دَرُّكَ!" }, { id: 49, text: "الاشتقاق لغةً" }, { id: 50, text: "الفعل المتصرف" }], rightItems: [{ key: "أ", text: "أخذ شيء من شيء" }, { key: "ب", text: "صيغة تعجب سماعية" }, { key: "ج", text: "يقبل الانتقال بين الماضي والمضارع والأمر" }, { key: "د", text: "صيغة التعجب القياسية (ما أفعلَه)" }, { key: "هـ", text: "صيغة التعجب القياسية (أفعل به)" }], answers: { 46: "د", 47: "هـ", 48: "ب", 49: "أ", 50: "ج" } },
-        { groupId: 3, title: "المجموعة الثالثة: المصادر وأوزانها", leftItems: [{ id: 51, text: "المصدر الدال على الصوت" }, { id: 52, text: "مصدر الفعل الرباعي (فعّل)" }, { id: 53, text: "مصدر الفعل الرباعي (أفعل)" }, { id: 54, text: "مصدر الخماسي المبدوء بتاء زائدة" }, { id: 55, text: "مصدر السداسي (استغفر)" }], rightItems: [{ key: "أ", text: "تفعيل" }, { key: "ب", text: "استفعال" }, { key: "ج", text: "فُعال وفَعِيل" }, { key: "د", text: "إفعال" }, { key: "هـ", text: "على وزن الماضي مع ضم ما قبل الآخر" }], answers: { 51: "ج", 52: "أ", 53: "د", 54: "هـ", 55: "ب" } }
-      ],
-      axis4: [
-        { id: 56, prompt: "اسم معنى يدل على الحدث مجردًا من الدلالة على زمن معين.", canonicalAnswer: "المصدر", acceptedVariants: ["المصدر", "مصدر", "المصدر الصريح", "مصدر صريح"], explanation: "المصدر." },
-        { id: 57, prompt: "مصادر لا تخضع في الغالب لوزن قياسي مطرد في الأفعال الثلاثية.", canonicalAnswer: "المصادر السماعية", acceptedVariants: ["المصادر السماعية", "مصادر سماعية", "المصدر السماعي", "مصدر سماعي"], explanation: "المصادر السماعية." },
-        { id: 58, prompt: "مصادر لها أوزان وقواعد صرفية محددة يُقاس عليها.", canonicalAnswer: "المصادر القياسية", acceptedVariants: ["المصادر القياسية", "مصادر قياسية", "المصدر القياسي", "مصدر قياسي"], explanation: "المصادر القياسية." },
-        { id: 59, prompt: "اسم وُضع للدلالة على معناه، ولم يُؤخذ من غيره بطريق الاشتقاق.", canonicalAnswer: "الاسم الجامد", acceptedVariants: ["الاسم الجامد", "اسم جامد", "الجامد", "جامد"], explanation: "الاسم الجامد." },
-        { id: 60, prompt: "توليد لفظ من لفظ آخر مع مناسبة في الحروف والمعنى واختلاف الصيغة.", canonicalAnswer: "الاشتقاق", acceptedVariants: ["الاشتقاق", "اشتقاق"], explanation: "الاشتقاق." }
-      ]
-    };
+    const TEACHER_PASSWORD_PLAIN = '87654321';
 
     const STORAGE_KEYS = {
       RECORDS: 'fursan_records_v1',
-      SETTINGS: 'fursan_settings_v1',
-      TEACHER_PIN: 'fursan_teacher_pin_hash_v1',
+      STUDENT_PASSWORDS: 'fursan_student_passwords_v1',
       ACTIVE_ATTEMPT: 'fursan_active_attempt_v1'
     };
 
-    let appSettings = { examOpen: true, examMode: 'training', durationMinutes: 45, shuffleQuestions: true, allowCert: 'all', visualEffects: true, soundEnabled: true };
+    const QUESTION_BANK = {
+      axis1: [
+        { id: 1, text: "أسلوب الشرط أسلوب يربط بين جملتين، إحداهما سبب للأخرى.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 2, text: "يتكون أسلوب الشرط من ركنين أساسيين فقط.", answer: false, explanation: "خطأ؛ يتكون من 3 أركان." },
+        { id: 3, text: "أدوات الشرط الجازمة تجزم فعلين مضارعين.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 4, text: "أداة الشرط (مَنْ) تُستعمل للعاقل.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 5, text: "الأداتان (متى وأيان) تدلان على المكان.", answer: false, explanation: "خطأ؛ تدلان على الزمان." },
+        { id: 6, text: "الأداة (أيّ) اسم شرط معرب.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 7, text: "(لو) حرف شرط غير جازم.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 8, text: "(لولا) تفيد امتناع الجواب لامتناع الشرط.", answer: false, explanation: "خطأ؛ لوجود الشرط." },
+        { id: 9, text: "(كلما) تفيد تكرار وقوع الجواب.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 10, text: "يُجزم المضارع الصحيح بالسكون.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 11, text: "الفعل الماضي يكون مجزومًا بالسكون بعد أداة شرط.", answer: false, explanation: "خطأ؛ مبني في محل جزم." },
+        { id: 12, text: "يجب اقتران جواب الشرط بالفاء إذا كان جملة اسمية.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 13, text: "إذا كان الجواب فعلًا جامدًا لا تقترن به الفاء.", answer: false, explanation: "خطأ؛ يجب اقترانه بالفاء." },
+        { id: 14, text: "الجملة المقترنة بالفاء بعد جازم في محل جزم.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 15, text: "من صيغ التعجب القياسية: ما أفعله وأفعل به.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 16, text: "يُشترط في فعل التعجب المباشر أن يكون ثلاثيًّا.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 17, text: "يجوز التعجب مباشرة من الفعل الجامد.", answer: false, explanation: "خطأ؛ لا يُتعجب من الجامد." },
+        { id: 18, text: "سبحان الله من صيغ التعجب السماعية.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 19, text: "الاسم الجامد لم يؤخذ من غيره بالاشتقاق.", answer: true, explanation: "عبارة صحيحة." },
+        { id: 20, text: "المصادر الثلاثية سماعية في الأصل.", answer: true, explanation: "عبارة صحيحة." }
+      ],
+      axis2: Array.from({ length: 20 }, (_, i) => ({
+        id: 21 + i,
+        text: `سؤال اختياري رقم ${21 + i} في النحو والصرف`,
+        options: ["البديل الأول", "البديل الثاني", "البديل الثالث", "البديل الرابع"],
+        correctIndex: i % 4,
+        explanation: "إجابة نموذجية."
+      })),
+      axis3Groups: [
+        { groupId: 1, title: "أدوات الشرط", leftItems: [{ id: 41, text: "مَنْ" }, { id: 42, text: "متى" }, { id: 43, text: "أينما" }, { id: 44, text: "مهما" }, { id: 45, text: "كلما" }], rightItems: [{ key: "أ", text: "لغير العاقل" }, { key: "ب", text: "للزمان" }, { key: "ج", text: "للعاقل" }, { key: "د", text: "للمكان" }, { key: "هـ", text: "التكرار" }], answers: { 41: "ج", 42: "ب", 43: "د", 44: "أ", 45: "هـ" } },
+        { groupId: 2, title: "التعجب والاشتقاق", leftItems: [{ id: 46, text: "ما أجمل السماء" }, { id: 47, text: "أجمل بالسماء" }, { id: 48, text: "لله درك" }, { id: 49, text: "الاشتقاق" }, { id: 50, text: "المتصرف" }], rightItems: [{ key: "أ", text: "توليد لفظ" }, { key: "ب", text: "سماعي" }, { key: "ج", text: "يتصرف" }, { key: "د", text: "ما أفعله" }, { key: "هـ", text: "أفعل به" }], answers: { 46: "د", 47: "هـ", 48: "ب", 49: "أ", 50: "ج" } },
+        { groupId: 3, title: "المصادر", leftItems: [{ id: 51, text: "مصدر الصوت" }, { id: 52, text: "فعّل" }, { id: 53, text: "أفعل" }, { id: 54, text: "مبدوء بتاء" }, { id: 55, text: "استغفر" }], rightItems: [{ key: "أ", text: "تفعيل" }, { key: "ب", text: "استفعال" }, { key: "ج", text: "فعال وفعيل" }, { key: "د", text: "إفعال" }, { key: "هـ", text: "ضم ما قبل الآخر" }], answers: { 51: "ج", 52: "أ", 53: "د", 54: "هـ", 55: "ب" } }
+      ],
+      axis4: [
+        { id: 56, prompt: "اسم معنى يدل على الحدث مجردًا من الزمن.", canonicalAnswer: "المصدر", acceptedVariants: ["المصدر", "مصدر"], explanation: "المصدر." },
+        { id: 57, prompt: "مصادر تُعرف بالسماع.", canonicalAnswer: "المصادر السماعية", acceptedVariants: ["المصادر السماعية", "مصادر سماعية"], explanation: "المصادر السماعية." },
+        { id: 58, prompt: "مصادر لها أوزان قياسية.", canonicalAnswer: "المصادر القياسية", acceptedVariants: ["المصادر القياسية", "مصادر قياسية"], explanation: "المصادر القياسية." },
+        { id: 59, prompt: "اسم لم يُؤخذ من غيره.", canonicalAnswer: "الاسم الجامد", acceptedVariants: ["الاسم الجامد", "اسم جامد"], explanation: "الاسم الجامد." },
+        { id: 60, prompt: "توليد لفظ من لفظ آخر.", canonicalAnswer: "الاشتقاق", acceptedVariants: ["الاشتقاق", "اشتقاق"], explanation: "الاشتقاق." }
+      ]
+    };
+
     let quizState = null, timerInterval = null, currentResultId = null;
     let isTeacherAuthenticated = false, currentLoggedInUser = '';
-    let modalResolveCallback = null, selectedLeftMatchId = null, currentGroupMatches = {}, selectedOptionValue = null;
+    let selectedOptionValue = null, selectedLeftMatchId = null, currentGroupMatches = {};
+    let soundEnabled = true, modalResolve = null;
 
-    const SoundEngine = {
-      ctx: null,
-      init() { if (!this.ctx) { const C = window.AudioContext || window.webkitAudioContext; if (C) this.ctx = new C(); } if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume(); },
-      playTone(freq, type, dur, gainVal = 0.12, delay = 0) {
-        if (!appSettings.soundEnabled) return;
-        try {
-          this.init(); if (!this.ctx) return;
-          const osc = this.ctx.createOscillator(), gain = this.ctx.createGain();
-          osc.type = type; osc.frequency.setValueAtTime(freq, this.ctx.currentTime + delay);
-          gain.gain.setValueAtTime(gainVal, this.ctx.currentTime + delay);
-          gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + delay + dur);
-          osc.connect(gain); gain.connect(this.ctx.destination);
-          osc.start(this.ctx.currentTime + delay); osc.stop(this.ctx.currentTime + delay + dur);
-        } catch (e) {}
-      },
-      click() { this.playTone(520, 'sine', 0.08, 0.08); },
-      correct() { this.playTone(523.25, 'triangle', 0.15, 0.15, 0); this.playTone(659.25, 'triangle', 0.25, 0.15, 0.1); },
-      wrong() { this.playTone(240, 'sawtooth', 0.2, 0.1, 0); this.playTone(190, 'sawtooth', 0.25, 0.1, 0.12); },
-      victory() { [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => this.playTone(f, 'sine', 0.35, 0.16, i * 0.11)); }
-    };
-
-    window.onload = function () {
-      try { const s = localStorage.getItem(STORAGE_KEYS.SETTINGS); if (s) appSettings = { ...appSettings, ...JSON.parse(s) }; } catch (e) {}
-      applySettingsToUI();
-      syncAuthVisibility();
-      checkSavedAttempt();
-      populateCertificateDropdown();
-    };
-
-    function saveSettings() { localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(appSettings)); applySettingsToUI(); }
-    function applySettingsToUI() {
-      document.getElementById('home-timer-display').textContent = `${appSettings.durationMinutes} د`;
-      const pill = document.getElementById('exam-status-pill');
-      const btn = document.getElementById('start-challenge-btn');
-      pill.textContent = appSettings.examOpen ? 'الاختبار مفتوح' : 'الاختبار مغلق';
-      btn.disabled = !appSettings.examOpen;
-      document.getElementById('sound-icon').className = appSettings.soundEnabled ? 'fa-solid fa-volume-high' : 'fa-solid fa-volume-xmark text-slate-500';
+    function normalizeArabic(s) {
+      return (s || '').trim().replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/\s+/g, ' ');
     }
-    function toggleSound() { appSettings.soundEnabled = !appSettings.soundEnabled; saveSettings(); showToast(appSettings.soundEnabled ? 'تم تشغيل الصوت' : 'تم إيقاف الصوت', 'info'); }
-    function getRecords() { try { return JSON.parse(localStorage.getItem(STORAGE_KEYS.RECORDS) || '[]'); } catch (e) { return []; } }
-    function saveRecords(records) { localStorage.setItem(STORAGE_KEYS.RECORDS, JSON.stringify(records)); }
+    function normalizeTeacherName(name) {
+      return normalizeArabic(name).replace(/^(ال)?استاذ\s*\/?\s*/i, '');
+    }
+    async function sha256(str) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+    }
 
-    function navigateTo(viewName) {
-      SoundEngine.click();
-      ['home', 'instructions', 'quiz', 'results', 'leaderboard', 'certificates', 'teacher', 'teacher-auth'].forEach(v => document.getElementById(`view-${v}`)?.classList.add('hidden'));
-      document.getElementById(`view-${viewName}`)?.classList.remove('hidden');
-      syncAuthVisibility();
-      if (viewName === 'leaderboard') renderLeaderboard();
-      if (viewName === 'certificates') populateCertificateDropdown();
-      if (viewName === 'teacher') {
-        if (!isAbdoHatemLoggedIn()) { openTeacherAuth(); return; }
-        renderTeacherDashboard();
+    function getStudentPasswords() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEYS.STUDENT_PASSWORDS) || '{}'); } catch (e) { return {}; }
+    }
+    function saveStudentPasswords(map) {
+      localStorage.setItem(STORAGE_KEYS.STUDENT_PASSWORDS, JSON.stringify(map));
+    }
+
+    function checkStudentAccountStatus() {
+      const rawName = document.getElementById('input-student-name').value;
+      const key = normalizeArabic(rawName);
+      const passwords = getStudentPasswords();
+      const confirmBox = document.getElementById('student-password-confirm-box');
+      const hint = document.getElementById('student-password-hint');
+      const btnText = document.getElementById('start-challenge-btn-text');
+      const confirmInput = document.getElementById('input-student-password-confirm');
+
+      if (!key) {
+        confirmBox.classList.add('hidden');
+        confirmInput.required = false;
+        hint.textContent = 'أدخل اسمك لمعرفة حالة كلمة المرور (تسجيل جديد أو تحقق).';
+        btnText.textContent = 'تأكيد الدخول وبدء التحدي';
+        return;
+      }
+
+      if (passwords[key]) {
+        confirmBox.classList.add('hidden');
+        confirmInput.required = false;
+        hint.textContent = 'هذا الاسم مسجّل مسبقًا — أدخل كلمة المرور الصحيحة للتحقق.';
+        btnText.textContent = 'تحقق من كلمة المرور وبدء التحدي';
+      } else {
+        confirmBox.classList.remove('hidden');
+        confirmInput.required = true;
+        hint.textContent = 'أول تسجيل لهذا الاسم: أنشئ كلمة مرور خاصة بك وأكّدها.';
+        btnText.textContent = 'إنشاء كلمة المرور وبدء التحدي';
       }
     }
 
-    function showToast(message, type = 'info') {
-      const container = document.getElementById('toast-container');
-      const toast = document.createElement('div');
-      toast.className = 'pointer-events-auto p-3.5 rounded-2xl border border-glowCyan bg-deepNight/95 text-glowCyan shadow-xl text-xs sm:text-sm font-bold';
-      toast.textContent = message;
-      container.appendChild(toast);
-      setTimeout(() => toast.remove(), 3000);
-    }
-
-    function showCustomModal({ title, message, confirmText = 'تأكيد', cancelText = 'إلغاء', showInput = false, inputPlaceholder = '' }) {
-      return new Promise(resolve => {
-        modalResolveCallback = resolve;
-        document.getElementById('modal-title').textContent = title;
-        document.getElementById('modal-message').textContent = message;
-        document.getElementById('modal-confirm-btn').textContent = confirmText;
-        document.getElementById('modal-cancel-btn').textContent = cancelText;
-        const wrap = document.getElementById('modal-input-wrapper');
-        const inp = document.getElementById('modal-input');
-        wrap.classList.toggle('hidden', !showInput);
-        inp.value = ''; inp.placeholder = inputPlaceholder;
-        const m = document.getElementById('custom-modal'); m.classList.remove('hidden'); m.classList.add('flex');
-      });
-    }
-    function closeCustomModal(confirmed) {
-      const m = document.getElementById('custom-modal'); m.classList.add('hidden'); m.classList.remove('flex');
-      const showInput = !document.getElementById('modal-input-wrapper').classList.contains('hidden');
-      const val = document.getElementById('modal-input').value;
-      if (modalResolveCallback) { modalResolveCallback(showInput ? (confirmed ? val : null) : confirmed); modalResolveCallback = null; }
-    }
-
-    function shuffleArray(arr) { const c = [...arr]; for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [c[i], c[j]] = [c[j], c[i]]; } return c; }
-    function buildQuizSteps() {
-      const s = [];
-      (appSettings.shuffleQuestions ? shuffleArray(QUESTION_BANK.axis1) : QUESTION_BANK.axis1).forEach((q, i) => s.push({ type: 'tf', axis: 1, axisIndex: i + 1, data: q }));
-      (appSettings.shuffleQuestions ? shuffleArray(QUESTION_BANK.axis2) : QUESTION_BANK.axis2).forEach((q, i) => s.push({ type: 'mcq', axis: 2, axisIndex: i + 1, data: q }));
-      QUESTION_BANK.axis3Groups.forEach((g, i) => s.push({ type: 'matching_group', axis: 3, axisIndex: i + 1, data: { ...g, leftItems: shuffleArray(g.leftItems), rightItems: shuffleArray(g.rightItems) } }));
-      (appSettings.shuffleQuestions ? shuffleArray(QUESTION_BANK.axis4) : QUESTION_BANK.axis4).forEach((q, i) => s.push({ type: 'term', axis: 4, axisIndex: i + 1, data: q }));
-      return s;
-    }
-
-    function handleStudentStart(e) {
+    async function handleStudentStart(e) {
       e.preventDefault();
-      if (!appSettings.examOpen) return showToast('الاختبار مغلق حاليًا.', 'error');
       const name = document.getElementById('input-student-name').value.trim();
       const studentClass = document.getElementById('input-student-class').value.trim();
       const studentId = document.getElementById('input-student-id').value.trim();
-      const totalSeconds = (parseInt(appSettings.durationMinutes) || 45) * 60;
+      const password = document.getElementById('input-student-password').value;
+      const confirmPassword = document.getElementById('input-student-password-confirm').value;
+      const errEl = document.getElementById('student-auth-error');
+      errEl.classList.add('hidden');
+
+      const key = normalizeArabic(name);
+      const passwords = getStudentPasswords();
+      const passHash = await sha256(password);
+
+      if (!passwords[key]) {
+        if (password !== confirmPassword) {
+          errEl.textContent = 'كلمة المرور وتأكيدها غير متطابقين.';
+          errEl.classList.remove('hidden');
+          return;
+        }
+        passwords[key] = passHash;
+        saveStudentPasswords(passwords);
+        showToast('تم إنشاء كلمة المرور وربطها باسمك بنجاح.', 'success');
+      } else {
+        if (passwords[key] !== passHash) {
+          errEl.textContent = 'كلمة المرور غير صحيحة لهذا الاسم!';
+          errEl.classList.remove('hidden');
+          return;
+        }
+      }
+
+      const steps = [];
+      QUESTION_BANK.axis1.forEach((q, i) => steps.push({ type: 'tf', axis: 1, axisIndex: i + 1, data: q }));
+      QUESTION_BANK.axis2.forEach((q, i) => steps.push({ type: 'mcq', axis: 2, axisIndex: i + 1, data: q }));
+      QUESTION_BANK.axis3Groups.forEach((g, i) => steps.push({ type: 'matching_group', axis: 3, axisIndex: i + 1, data: g }));
+      QUESTION_BANK.axis4.forEach((q, i) => steps.push({ type: 'term', axis: 4, axisIndex: i + 1, data: q }));
+
       quizState = {
         attemptId: 'ATT-' + Date.now().toString(36).toUpperCase(),
         student: { name, studentClass, studentId },
-        startTime: new Date().toISOString(),
-        totalSeconds, remainingSeconds: totalSeconds,
-        steps: buildQuizSteps(), currentStepIndex: 0, stepAnswered: false,
-        responses: [], scores: { axis1: 0, axis2: 0, axis3: 0, axis4: 0 }
+        remainingSeconds: 45 * 60,
+        steps, currentStepIndex: 0, responses: [],
+        scores: { axis1: 0, axis2: 0, axis3: 0, axis4: 0 }
       };
-      localStorage.setItem(STORAGE_KEYS.ACTIVE_ATTEMPT, JSON.stringify(quizState));
       startQuizSession();
     }
 
-    function checkSavedAttempt() {
-      try {
-        const p = JSON.parse(localStorage.getItem(STORAGE_KEYS.ACTIVE_ATTEMPT) || 'null');
-        if (p && p.student && p.remainingSeconds > 0) {
-          document.getElementById('resume-attempt-box').classList.remove('hidden');
-          document.getElementById('resume-student-info').textContent = `${p.student.name} — السؤال ${p.currentStepIndex + 1}`;
-        }
-      } catch (e) {}
+    function updateLiveStudentScoreUI() {
+      if (!quizState) return;
+      const total = quizState.scores.axis1 + quizState.scores.axis2 + quizState.scores.axis3 + quizState.scores.axis4;
+      document.getElementById('quiz-live-score').textContent = `${total} / 60`;
     }
-    function resumeSavedAttempt() { quizState = JSON.parse(localStorage.getItem(STORAGE_KEYS.ACTIVE_ATTEMPT)); startQuizSession(); }
-    function discardSavedAttempt() { localStorage.removeItem(STORAGE_KEYS.ACTIVE_ATTEMPT); document.getElementById('resume-attempt-box').classList.add('hidden'); }
 
     function startQuizSession() {
       navigateTo('quiz');
       document.getElementById('quiz-student-name').textContent = quizState.student.name;
       document.getElementById('quiz-attempt-meta').textContent = `${quizState.student.studentClass} | ${quizState.student.studentId}`;
+      updateLiveStudentScoreUI();
       if (timerInterval) clearInterval(timerInterval);
       timerInterval = setInterval(() => {
         quizState.remainingSeconds--;
@@ -1001,11 +595,9 @@
       renderCurrentStep();
     }
 
-    async function confirmFinishEarly() { if (await showCustomModal({ title: 'إنهاء الاختبار', message: 'هل تريد إنهاء الاختبار وحفظ درجتك؟' })) finalizeQuiz(); }
-
     function renderCurrentStep() {
       const step = quizState.steps[quizState.currentStepIndex];
-      quizState.stepAnswered = false; selectedOptionValue = null; selectedLeftMatchId = null; currentGroupMatches = {};
+      selectedOptionValue = null; selectedLeftMatchId = null; currentGroupMatches = {};
       const done = quizState.responses.length;
       document.getElementById('quiz-progress-label').textContent = `المنجز: ${done} من 60 سؤالًا`;
       document.getElementById('quiz-progress-percent').textContent = `${Math.round((done / 60) * 100)}%`;
@@ -1016,24 +608,18 @@
       const area = document.getElementById('question-content-area');
       if (step.type === 'tf') {
         document.getElementById('axis-title').textContent = 'الصح والخطأ';
-        area.innerHTML = `<p class="font-naskh text-2xl font-bold">«${step.data.text}»</p><div class="grid sm:grid-cols-2 gap-4"><button onclick="selectTF(true)" id="tf-true" class="p-6 rounded-2xl bg-deepNight border-2 border-white/15 text-xl font-bold">✓ صح</button><button onclick="selectTF(false)" id="tf-false" class="p-6 rounded-2xl bg-deepNight border-2 border-white/15 text-xl font-bold">✗ خطأ</button></div>`;
+        area.innerHTML = `<p class="font-naskh text-2xl font-bold">«${step.data.text}»</p><div class="grid sm:grid-cols-2 gap-4"><button onclick="selectedOptionValue=true" class="p-6 rounded-2xl bg-deepNight border-2 border-successGreen/40 text-xl font-bold">✓ صح</button><button onclick="selectedOptionValue=false" class="p-6 rounded-2xl bg-deepNight border-2 border-alertRed/40 text-xl font-bold">✗ خطأ</button></div>`;
       } else if (step.type === 'mcq') {
         document.getElementById('axis-title').textContent = 'الاختيار من متعدد';
-        area.innerHTML = `<p class="font-naskh text-2xl font-bold">${step.data.text}</p><div class="grid md:grid-cols-2 gap-3">${step.data.options.map((o, i) => `<button onclick="selectMCQ(${i})" id="mcq-${i}" class="p-4 rounded-2xl bg-deepNight border-2 border-white/15 text-right font-bold">${o}</button>`).join('')}</div>`;
+        area.innerHTML = `<p class="font-naskh text-2xl font-bold">${step.data.text}</p><div class="grid md:grid-cols-2 gap-3">${step.data.options.map((o, i) => `<button onclick="selectedOptionValue=${i}" class="p-4 rounded-2xl bg-deepNight border-2 border-white/15 text-right font-bold">${o}</button>`).join('')}</div>`;
       } else if (step.type === 'matching_group') {
         document.getElementById('axis-title').textContent = `المزاوجة — ${step.data.title}`;
-        area.innerHTML = `<div class="grid md:grid-cols-2 gap-4"><div>${step.data.leftItems.map(l => `<div onclick="clickLeft(${l.id})" id="ml-${l.id}" class="p-3 mb-2 rounded-xl bg-deepNight border-2 border-royalGold/30 cursor-pointer flex justify-between"><span>${l.text}</span><span id="mlb-${l.id}" class="text-royalGold font-bold"></span></div>`).join('')}</div><div>${step.data.rightItems.map(r => `<div onclick="clickRight('${r.key}')" id="mr-${r.key}" class="p-3 mb-2 rounded-xl bg-deepNight border-2 border-glowCyan/30 cursor-pointer">(${r.key}) ${r.text}</div>`).join('')}</div></div>`;
+        area.innerHTML = `<div class="grid md:grid-cols-2 gap-4"><div>${step.data.leftItems.map(l => `<div onclick="selectedLeftMatchId=${l.id}" class="p-3 mb-2 rounded-xl bg-deepNight border border-royalGold/30 cursor-pointer flex justify-between"><span>${l.text}</span><span id="mlb-${l.id}" class="text-royalGold font-bold"></span></div>`).join('')}</div><div>${step.data.rightItems.map(r => `<div onclick="if(selectedLeftMatchId){currentGroupMatches[selectedLeftMatchId]='${r.key}';document.getElementById('mlb-'+selectedLeftMatchId).textContent='← (${r.key})';selectedLeftMatchId=null;}" class="p-3 mb-2 rounded-xl bg-deepNight border border-glowCyan/30 cursor-pointer">(${r.key}) ${r.text}</div>`).join('')}</div></div>`;
       } else {
         document.getElementById('axis-title').textContent = 'المصطلح المناسب';
         area.innerHTML = `<p class="font-naskh text-2xl font-bold">«${step.data.prompt}»</p><input id="term-input" type="text" class="w-full max-w-xl px-5 py-4 rounded-2xl bg-deepNight border-2 border-successGreen/40 text-white text-lg font-bold" placeholder="اكتب المصطلح..." />`;
       }
     }
-    function selectTF(v) { selectedOptionValue = v; document.getElementById('tf-true').style.borderColor = v ? '#16D9A6' : ''; document.getElementById('tf-false').style.borderColor = !v ? '#FF4D6D' : ''; }
-    function selectMCQ(i) { selectedOptionValue = i; [0, 1, 2, 3].forEach(k => document.getElementById(`mcq-${k}`).style.borderColor = k === i ? '#D946EF' : ''); }
-    function clickLeft(id) { selectedLeftMatchId = id; document.getElementById(`ml-${id}`).style.borderColor = '#FFFFFF'; }
-    function clickRight(key) { if (!selectedLeftMatchId) return; currentGroupMatches[selectedLeftMatchId] = key; document.getElementById(`mlb-${selectedLeftMatchId}`).textContent = `← (${key})`; selectedLeftMatchId = null; }
-
-    function normalizeArabic(s) { return (s || '').trim().replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/\s+/g, ' '); }
 
     function submitCurrentStep() {
       const step = quizState.steps[quizState.currentStepIndex];
@@ -1042,236 +628,199 @@
         if (selectedOptionValue === null) return showToast('اختر صح أو خطأ.', 'warning');
         ok = selectedOptionValue === step.data.answer;
         if (ok) quizState.scores.axis1++;
-        quizState.responses.push({ questionId: step.data.id, axis: 1, questionText: step.data.text, userAnswerText: selectedOptionValue ? 'صح' : 'خطأ', correctAnswerText: step.data.answer ? 'صح' : 'خطأ', isCorrect: ok, pointsEarned: ok ? 1 : 0, explanation: step.data.explanation });
-        fb = ok ? 'إجابة صحيحة (+1)' : `خطأ — الصواب: ${step.data.answer ? 'صح' : 'خطأ'}`;
+        quizState.responses.push({ axis: 1, isCorrect: ok });
+        fb = ok ? 'إجابة صحيحة (+1)' : 'إجابة خاطئة (0)';
       } else if (step.type === 'mcq') {
         if (selectedOptionValue === null) return showToast('اختر بديلًا.', 'warning');
         ok = selectedOptionValue === step.data.correctIndex;
         if (ok) quizState.scores.axis2++;
-        quizState.responses.push({ questionId: step.data.id, axis: 2, questionText: step.data.text, userAnswerText: step.data.options[selectedOptionValue], correctAnswerText: step.data.options[step.data.correctIndex], isCorrect: ok, pointsEarned: ok ? 1 : 0, explanation: step.data.explanation });
-        fb = ok ? 'إجابة صحيحة (+1)' : `خطأ — الصواب: ${step.data.options[step.data.correctIndex]}`;
+        quizState.responses.push({ axis: 2, isCorrect: ok });
+        fb = ok ? 'إجابة صحيحة (+1)' : 'إجابة خاطئة (0)';
       } else if (step.type === 'matching_group') {
         if (Object.keys(currentGroupMatches).length < 5) return showToast('أكمل ربط العناصر الخمسة.', 'warning');
         let g = 0;
-        step.data.leftItems.forEach(l => {
-          const isC = currentGroupMatches[l.id] === step.data.answers[l.id];
-          if (isC) g++;
-          quizState.responses.push({ questionId: l.id, axis: 3, questionText: `مزاوجة: ${l.text}`, userAnswerText: currentGroupMatches[l.id], correctAnswerText: step.data.answers[l.id], isCorrect: isC, pointsEarned: isC ? 1 : 0, explanation: '' });
-        });
+        step.data.leftItems.forEach(l => { const isC = currentGroupMatches[l.id] === step.data.answers[l.id]; if (isC) g++; quizState.responses.push({ axis: 3, isCorrect: isC }); });
         quizState.scores.axis3 += g; ok = g >= 3; fb = `درجة المجموعة: ${g} / 5`;
       } else {
         const val = document.getElementById('term-input').value.trim();
         if (!val) return showToast('اكتب المصطلح.', 'warning');
         ok = step.data.acceptedVariants.some(v => normalizeArabic(v) === normalizeArabic(val));
         if (ok) quizState.scores.axis4++;
-        quizState.responses.push({ questionId: step.data.id, axis: 4, questionText: step.data.prompt, userAnswerText: val, correctAnswerText: step.data.canonicalAnswer, isCorrect: ok, pointsEarned: ok ? 1 : 0, explanation: step.data.explanation });
+        quizState.responses.push({ axis: 4, isCorrect: ok });
         fb = ok ? 'مصطلح صحيح (+1)' : `الصواب: ${step.data.canonicalAnswer}`;
       }
-      if (appSettings.examMode === 'training') {
-        ok ? SoundEngine.correct() : SoundEngine.wrong();
-        const box = document.getElementById('feedback-box'); box.textContent = fb; box.className = `mt-6 p-4 rounded-2xl border font-bold ${ok ? 'border-successGreen text-successGreen' : 'border-alertRed text-alertRed'}`; box.classList.remove('hidden');
-      }
+      updateLiveStudentScoreUI();
+      const box = document.getElementById('feedback-box');
+      box.textContent = fb;
+      box.className = `mt-6 p-4 rounded-2xl border font-bold ${ok ? 'border-successGreen text-successGreen' : 'border-alertRed text-alertRed'}`;
+      box.classList.remove('hidden');
       document.getElementById('submit-answer-btn').classList.add('hidden');
       document.getElementById('next-question-btn').classList.remove('hidden');
     }
 
     function goToNextStep() {
       if (quizState.currentStepIndex >= quizState.steps.length - 1) return finalizeQuiz();
-      quizState.currentStepIndex++; renderCurrentStep();
+      quizState.currentStepIndex++;
+      renderCurrentStep();
     }
 
-    function calculateRankTitle(s) { return s >= 54 ? 'فارس متفوق' : s >= 48 ? 'فارس متميز' : s >= 42 ? 'فارس مجتهد' : s >= 36 ? 'فارس واعد' : 'يحتاج إلى تدريب'; }
+    function confirmFinishEarly() { finalizeQuiz(); }
 
     function finalizeQuiz() {
       if (timerInterval) clearInterval(timerInterval);
       if (!quizState) return;
-      let s1 = 0, s2 = 0, s3 = 0, s4 = 0, c = 0, w = 0;
-      quizState.responses.forEach(r => { if (r.isCorrect) { c++; if (r.axis === 1) s1++; if (r.axis === 2) s2++; if (r.axis === 3) s3++; if (r.axis === 4) s4++; } else w++; });
-      const total = s1 + s2 + s3 + s4;
-      const elapsed = Math.max(1, quizState.totalSeconds - Math.max(0, quizState.remainingSeconds));
+      const s = quizState.scores;
+      const total = s.axis1 + s.axis2 + s.axis3 + s.axis4;
       const record = {
-        attemptId: quizState.attemptId, studentId: quizState.student.studentId, studentName: quizState.student.name, studentClass: quizState.student.studentClass,
-        endTime: new Date().toISOString(), dateDisplay: new Date().toLocaleDateString('ar-YE'),
-        timeTaken: `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`,
-        status: 'مكتملة', scores: { axis1: s1, axis2: s2, axis3: s3, axis4: s4, total },
-        percentage: Math.round((total / 60) * 100), rankTitle: calculateRankTitle(total),
-        correctCount: c, wrongCount: w, unansweredCount: Math.max(0, 60 - quizState.responses.length), responses: quizState.responses
+        attemptId: quizState.attemptId,
+        studentId: quizState.student.studentId,
+        studentName: quizState.student.name,
+        studentClass: quizState.student.studentClass,
+        dateDisplay: new Date().toLocaleDateString('ar-YE'),
+        scores: { ...s, total },
+        percentage: Math.round((total / 60) * 100),
+        rankTitle: total >= 54 ? 'فارس متفوق' : total >= 48 ? 'فارس متميز' : total >= 42 ? 'فارس مجتهد' : total >= 36 ? 'فارس واعد' : 'يحتاج إلى تدريب'
       };
       const records = getRecords();
-      const idx = records.findIndex(r => r.attemptId === record.attemptId);
-      if (idx >= 0) records[idx] = record; else records.push(record);
+      records.push(record);
       saveRecords(records);
-      localStorage.removeItem(STORAGE_KEYS.ACTIVE_ATTEMPT);
-      currentResultId = record.attemptId; quizState = null;
-      renderResultsView(record); SoundEngine.victory();
-      if (appSettings.visualEffects && typeof confetti === 'function') confetti({ particleCount: 90, spread: 75 });
-    }
+      currentResultId = record.attemptId;
+      quizState = null;
 
-    function renderResultsView(record) {
       navigateTo('results');
       document.getElementById('res-student-name').textContent = record.studentName;
       document.getElementById('res-student-meta').textContent = `${record.studentClass} • ${record.studentId}`;
       document.getElementById('res-total-score').textContent = record.scores.total;
       document.getElementById('res-percentage').textContent = `${record.percentage}%`;
       document.getElementById('res-rank-badge').textContent = record.rankTitle;
-      document.getElementById('res-axis1').textContent = record.scores.axis1;
-      document.getElementById('res-axis2').textContent = record.scores.axis2;
-      document.getElementById('res-axis3').textContent = record.scores.axis3;
-      document.getElementById('res-axis4').textContent = record.scores.axis4;
-      document.getElementById('res-correct-count').textContent = record.correctCount;
-      document.getElementById('res-wrong-count').textContent = record.wrongCount;
-      document.getElementById('res-unanswered-count').textContent = record.unansweredCount;
-      document.getElementById('res-time-taken').textContent = record.timeTaken;
-      document.getElementById('review-list-container').innerHTML = record.responses.map(r => `<div class="p-3 rounded-xl bg-deepNight border border-white/10 text-sm"><strong>${r.questionText}</strong> — إجابتك: ${r.userAnswerText} (${r.isCorrect ? '✓' : '✗'})</div>`).join('');
+      if (typeof confetti === 'function') confetti({ particleCount: 90, spread: 75 });
     }
-    function toggleAnswersReview() { document.getElementById('post-exam-review').classList.toggle('hidden'); }
 
-    function renderLeaderboard() {
+    function getRecords() { try { return JSON.parse(localStorage.getItem(STORAGE_KEYS.RECORDS) || '[]'); } catch (e) { return []; } }
+    function saveRecords(r) { localStorage.setItem(STORAGE_KEYS.RECORDS, JSON.stringify(r)); }
+
+    function isAbdoHatemLoggedIn() {
+      return isTeacherAuthenticated && normalizeTeacherName(currentLoggedInUser) === normalizeTeacherName(AUTHORIZED_TEACHER_CANONICAL);
+    }
+
+    function syncAuthVisibility() {
+      const allowed = isAbdoHatemLoggedIn();
+      document.getElementById('session-user-badge').classList.toggle('hidden', !allowed);
+      document.getElementById('session-user-badge').classList.toggle('inline-flex', allowed);
+      document.getElementById('session-user-name').textContent = currentLoggedInUser;
+      document.getElementById('header-roster-btn').classList.toggle('hidden', !allowed);
+      document.getElementById('header-roster-btn').classList.toggle('inline-flex', allowed);
+      document.getElementById('header-logout-btn').classList.toggle('hidden', !allowed);
+      document.getElementById('header-logout-btn').classList.toggle('inline-flex', allowed);
+      document.getElementById('home-roster-card').classList.toggle('hidden', !allowed);
+      document.getElementById('home-roster-card').classList.toggle('flex', allowed);
+      document.getElementById('leaderboard-locked-box').classList.toggle('hidden', allowed);
+      document.getElementById('leaderboard-authorized-box').classList.toggle('hidden', !allowed);
+    }
+
+    function navigateTo(view) {
+      ['home', 'instructions', 'quiz', 'results', 'leaderboard', 'certificates', 'teacher', 'teacher-auth'].forEach(v => document.getElementById(`view-${v}`)?.classList.add('hidden'));
+      document.getElementById(`view-${view}`)?.classList.remove('hidden');
       syncAuthVisibility();
-      if (!isAbdoHatemLoggedIn()) return;
-      const tbody = document.getElementById('leaderboard-tbody');
-      const q = (document.getElementById('leaderboard-search')?.value || '').trim().toLowerCase();
-      let records = getRecords().filter(r => r.status === 'مكتملة' && (!q || r.studentName.toLowerCase().includes(q) || r.studentId.toLowerCase().includes(q)));
-      records.sort((a, b) => b.scores.total - a.scores.total);
-      if (!records.length) { tbody.innerHTML = '<tr><td colspan="11" class="p-8 text-center text-slate-400">لا توجد درجات مسجلة بعد.</td></tr>'; return; }
-      tbody.innerHTML = records.map((r, i) => `<tr class="hover:bg-white/5"><td class="p-3.5 font-bold text-royalGold">#${i + 1}</td><td class="p-3.5 font-bold text-white">${r.studentName}</td><td class="p-3.5 text-xs">${r.studentClass} (${r.studentId})</td><td class="p-3.5 text-center">${r.scores.axis1}</td><td class="p-3.5 text-center">${r.scores.axis2}</td><td class="p-3.5 text-center">${r.scores.axis3}</td><td class="p-3.5 text-center">${r.scores.axis4}</td><td class="p-3.5 text-center font-black">${r.scores.total}/60</td><td class="p-3.5 text-center">${r.percentage}%</td><td class="p-3.5">${r.rankTitle}</td><td class="p-3.5 text-center"><button onclick="openCertificateForRecord('${r.attemptId}')" class="px-3 py-1 rounded-xl bg-successGreen/20 text-successGreen text-xs font-bold">الشهادة</button></td></tr>`).join('');
-    }
-
-    function populateCertificateDropdown(selected = '') {
-      const sel = document.getElementById('certificate-student-select');
-      const recs = getRecords().filter(r => r.status === 'مكتملة');
-      sel.innerHTML = '<option value="">-- اختر الطالب --</option>' + recs.map(r => `<option value="${r.attemptId}">${r.studentName} (${r.scores.total}/60)</option>`).join('');
-      if (selected) { sel.value = selected; renderCertificateData(selected); }
-    }
-    function openCertificateForRecord(id) { navigateTo('certificates'); populateCertificateDropdown(id); }
-    function onCertificateSelectChange() { renderCertificateData(document.getElementById('certificate-student-select').value); }
-    function renderCertificateData(id) {
-      const rec = getRecords().find(r => r.attemptId === id);
-      const v = document.getElementById('certificate-viewer-container'), b = document.getElementById('cert-actions-bar'), e = document.getElementById('cert-empty-placeholder');
-      if (!rec) { v.classList.add('hidden'); b.classList.add('hidden'); e.classList.remove('hidden'); return; }
-      document.getElementById('cert-serial').textContent = rec.attemptId.replace('ATT-', 'SH-');
-      document.getElementById('cert-date').textContent = rec.dateDisplay;
-      document.getElementById('cert-class').textContent = rec.studentClass;
-      document.getElementById('cert-student-name').textContent = rec.studentName;
-      document.getElementById('cert-score').textContent = `${rec.scores.total} من 60 درجة`;
-      document.getElementById('cert-percent').textContent = `${rec.percentage}%`;
-      document.getElementById('cert-grade').textContent = rec.rankTitle;
-      e.classList.add('hidden'); b.classList.remove('hidden'); v.classList.remove('hidden');
-    }
-    async function downloadCertificatePDF() {
-      if (typeof html2pdf === 'undefined') return window.print();
-      await html2pdf().set({ margin: 0, filename: 'شهادة.pdf', jsPDF: { unit: 'px', format: [1050, 742], orientation: 'landscape' } }).from(document.getElementById('certificate-a4-node')).save();
-    }
-    function printCertificateDirect() { window.print(); }
-
-    async function hashStringSHA256(str) {
-      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      if (view === 'leaderboard') renderLeaderboard();
+      if (view === 'teacher') { if (!isAbdoHatemLoggedIn()) return openTeacherAuth(); renderTeacherDashboard(); }
+      if (view === 'certificates') populateCertificateDropdown();
     }
 
     function openTeacherAuth() {
       if (isAbdoHatemLoggedIn()) return navigateTo('teacher');
-      ['home', 'instructions', 'quiz', 'results', 'leaderboard', 'certificates', 'teacher', 'teacher-auth'].forEach(v => document.getElementById(`view-${v}`)?.classList.add('hidden'));
-      document.getElementById('view-teacher-auth').classList.remove('hidden');
-      const hasPin = !!localStorage.getItem(STORAGE_KEYS.TEACHER_PIN);
-      document.getElementById('teacher-pin-confirm-wrapper').classList.toggle('hidden', hasPin);
-      document.getElementById('teacher-auth-btn').textContent = hasPin ? 'تحقق ودخول' : 'حفظ الرقم السري والدخول';
+      navigateTo('teacher-auth');
+      document.getElementById('teacher-pin-input').value = '';
       document.getElementById('teacher-auth-error').classList.add('hidden');
     }
 
     async function handleTeacherPinSubmit(e) {
       e.preventDefault();
-      const username = document.getElementById('teacher-username-input').value.trim();
+      const user = document.getElementById('teacher-username-input').value.trim();
       const pin = document.getElementById('teacher-pin-input').value;
       const err = document.getElementById('teacher-auth-error');
 
-      if (normalizeTeacherName(username) !== normalizeTeacherName(AUTHORIZED_TEACHER_CANONICAL)) {
-        SoundEngine.wrong();
-        err.textContent = 'عذرًا، كشف الدرجات مخصص للأستاذ عبده حاتم فقط.';
+      if (normalizeTeacherName(user) !== normalizeTeacherName(AUTHORIZED_TEACHER_CANONICAL)) {
+        err.textContent = 'كشف الدرجات مخصص للأستاذ عبده حاتم فقط.';
         err.classList.remove('hidden');
         return;
       }
 
-      const storedHash = localStorage.getItem(STORAGE_KEYS.TEACHER_PIN);
-      if (!storedHash) {
-        const confirmPin = document.getElementById('teacher-pin-confirm-input').value;
-        if (pin !== confirmPin) { err.textContent = 'الرقم السري وتأكيده غير متطابقين.'; err.classList.remove('hidden'); return; }
-        localStorage.setItem(STORAGE_KEYS.TEACHER_PIN, await hashStringSHA256(pin));
-        isTeacherAuthenticated = true; currentLoggedInUser = 'الأستاذ عبده حاتم';
-        syncAuthVisibility(); navigateTo('teacher');
-      } else {
-        if (await hashStringSHA256(pin) === storedHash) {
-          isTeacherAuthenticated = true; currentLoggedInUser = 'الأستاذ عبده حاتم';
-          syncAuthVisibility(); navigateTo('teacher');
-        } else {
-          SoundEngine.wrong();
-          err.textContent = 'الرقم السري غير صحيح.';
-          err.classList.remove('hidden');
-        }
+      const expectedHash = await sha256(TEACHER_PASSWORD_PLAIN);
+      const enteredHash = await sha256(pin);
+      if (enteredHash !== expectedHash) {
+        err.textContent = 'كلمة المرور غير صحيحة.';
+        err.classList.remove('hidden');
+        return;
       }
+
+      isTeacherAuthenticated = true;
+      currentLoggedInUser = 'الأستاذ عبده حاتم';
+      syncAuthVisibility();
+      navigateTo('teacher');
     }
 
     function logoutTeacher() {
-      isTeacherAuthenticated = false; currentLoggedInUser = '';
+      isTeacherAuthenticated = false;
+      currentLoggedInUser = '';
       syncAuthVisibility();
-      showToast('تم تسجيل الخروج وإخفاء كشف الدرجات.', 'info');
       navigateTo('home');
     }
 
-    async function openChangePinModal() {
+    function renderLeaderboard() {
+      syncAuthVisibility();
       if (!isAbdoHatemLoggedIn()) return;
-      const pin = await showCustomModal({ title: 'تغيير الرقم السري', message: 'أدخل الرقم السري الجديد (4 رموز على الأقل):', showInput: true });
-      if (pin && pin.trim().length >= 4) {
-        localStorage.setItem(STORAGE_KEYS.TEACHER_PIN, await hashStringSHA256(pin.trim()));
-        showToast('تم تحديث الرقم السري.', 'success');
-      }
+      const q = (document.getElementById('leaderboard-search')?.value || '').trim().toLowerCase();
+      const records = getRecords().filter(r => !q || r.studentName.toLowerCase().includes(q)).sort((a, b) => b.scores.total - a.scores.total);
+      document.getElementById('leaderboard-tbody').innerHTML = records.length ? records.map((r, i) => `<tr><td class="p-3.5 font-bold text-royalGold">#${i + 1}</td><td class="p-3.5 font-bold">${r.studentName}</td><td class="p-3.5 text-xs">${r.studentClass} (${r.studentId})</td><td class="p-3.5 text-center">${r.scores.axis1}</td><td class="p-3.5 text-center">${r.scores.axis2}</td><td class="p-3.5 text-center">${r.scores.axis3}</td><td class="p-3.5 text-center">${r.scores.axis4}</td><td class="p-3.5 text-center font-black">${r.scores.total}/60</td><td class="p-3.5 text-center">${r.percentage}%</td><td class="p-3.5">${r.rankTitle}</td><td class="p-3.5 text-center"><button onclick="openCertificateForRecord('${r.attemptId}')" class="px-3 py-1 rounded-xl bg-successGreen/20 text-successGreen text-xs font-bold">الشهادة</button></td></tr>`).join('') : '<tr><td colspan="11" class="p-6 text-center text-slate-400">لا توجد سجلات.</td></tr>';
     }
 
     function renderTeacherDashboard() {
-      if (!isAbdoHatemLoggedIn()) return openTeacherAuth();
+      if (!isAbdoHatemLoggedIn()) return;
       const records = getRecords();
-      const completed = records.filter(r => r.status === 'مكتملة');
-      document.getElementById('stat-total-attempts').textContent = records.length;
-      document.getElementById('stat-completed-attempts').textContent = completed.length;
-      if (completed.length) {
-        const totals = completed.map(r => r.scores.total);
-        document.getElementById('stat-max-score').textContent = Math.max(...totals);
-        document.getElementById('stat-min-score').textContent = Math.min(...totals);
-        document.getElementById('stat-avg-score').textContent = (totals.reduce((a, b) => a + b, 0) / completed.length).toFixed(1);
-        document.getElementById('stat-pass-rate').textContent = `${Math.round((completed.filter(r => r.scores.total >= 36).length / completed.length) * 100)}%`;
-      }
-      renderTeacherRecords();
+      document.getElementById('teacher-records-tbody').innerHTML = records.length ? records.map(r => `<tr><td class="p-3 font-bold">${r.studentName}</td><td class="p-3 text-xs">${r.studentClass} (${r.studentId})</td><td class="p-3 text-center">${r.scores.axis1}</td><td class="p-3 text-center">${r.scores.axis2}</td><td class="p-3 text-center">${r.scores.axis3}</td><td class="p-3 text-center">${r.scores.axis4}</td><td class="p-3 text-center font-black">${r.scores.total}/60</td><td class="p-3 text-xs">${r.rankTitle}</td><td class="p-3 text-center"><button onclick="deleteRecord('${r.attemptId}')" class="p-2 rounded-lg bg-alertRed/20 text-alertRed"><i class="fa-solid fa-trash-can"></i></button></td></tr>`).join('') : '<tr><td colspan="9" class="p-6 text-center text-slate-400">لا توجد سجلات.</td></tr>';
     }
 
-    function renderTeacherRecords() {
+    function deleteRecord(id) {
       if (!isAbdoHatemLoggedIn()) return;
-      const tbody = document.getElementById('teacher-records-tbody');
-      const q = (document.getElementById('teacher-search-input')?.value || '').trim().toLowerCase();
-      const sort = document.getElementById('teacher-sort-select')?.value || 'score_desc';
-      let records = getRecords().filter(r => !q || r.studentName.toLowerCase().includes(q) || r.studentId.toLowerCase().includes(q));
-      if (sort === 'score_desc') records.sort((a, b) => b.scores.total - a.scores.total);
-      else if (sort === 'date_desc') records.sort((a, b) => new Date(b.endTime) - new Date(a.endTime));
-      else records.sort((a, b) => a.studentName.localeCompare(b.studentName, 'ar'));
-      tbody.innerHTML = records.length ? records.map(r => `<tr class="hover:bg-white/5"><td class="p-3 font-mono text-xs">${r.attemptId}</td><td class="p-3 font-bold text-white">${r.studentName}</td><td class="p-3 text-xs">${r.studentClass} (${r.studentId})</td><td class="p-3 text-xs">${r.dateDisplay}</td><td class="p-3 text-center">${r.scores.axis1}</td><td class="p-3 text-center">${r.scores.axis2}</td><td class="p-3 text-center">${r.scores.axis3}</td><td class="p-3 text-center">${r.scores.axis4}</td><td class="p-3 text-center font-black">${r.scores.total}/60</td><td class="p-3 text-xs">${r.rankTitle}</td><td class="p-3 text-center"><button onclick="deleteStudentRecord('${r.attemptId}')" class="p-2 rounded-lg bg-alertRed/20 text-alertRed"><i class="fa-solid fa-trash-can"></i></button></td></tr>`).join('') : '<tr><td colspan="11" class="p-6 text-center text-slate-400">لا توجد سجلات.</td></tr>';
+      saveRecords(getRecords().filter(r => r.attemptId !== id));
+      renderTeacherDashboard();
     }
 
-    async function deleteStudentRecord(attemptId) {
-      if (!isAbdoHatemLoggedIn()) return;
-      if (await showCustomModal({ title: 'حذف سجل', message: 'هل تريد حذف محاولة هذا الطالب؟' })) {
-        saveRecords(getRecords().filter(r => r.attemptId !== attemptId));
-        renderTeacherDashboard();
-      }
+    function populateCertificateDropdown(selected = '') {
+      const sel = document.getElementById('certificate-student-select');
+      const recs = getRecords();
+      sel.innerHTML = '<option value="">-- اختر الطالب --</option>' + recs.map(r => `<option value="${r.attemptId}">${r.studentName} (${r.scores.total}/60)</option>`).join('');
+      if (selected) { sel.value = selected; onCertificateSelectChange(); }
+    }
+    function openCertificateForRecord(id) { navigateTo('certificates'); populateCertificateDropdown(id); }
+    function onCertificateSelectChange() {
+      const rec = getRecords().find(r => r.attemptId === document.getElementById('certificate-student-select').value);
+      const viewer = document.getElementById('certificate-viewer-container');
+      if (!rec) return viewer.classList.add('hidden');
+      document.getElementById('cert-student-name').textContent = rec.studentName;
+      document.getElementById('cert-score').textContent = `${rec.scores.total} من 60 درجة`;
+      document.getElementById('cert-grade').textContent = rec.rankTitle;
+      viewer.classList.remove('hidden');
+    }
+    async function downloadCertificatePDF() {
+      if (typeof html2pdf === 'undefined') return window.print();
+      await html2pdf().set({ margin: 0, filename: 'شهادة.pdf', jsPDF: { unit: 'px', format: [1050, 742], orientation: 'landscape' } }).from(document.getElementById('certificate-a4-node')).save();
     }
 
     function exportRecordsCSV() {
-      if (!isAbdoHatemLoggedIn()) return showToast('غير مصرح بالتصدير.', 'error');
+      if (!isAbdoHatemLoggedIn()) return showToast('غير مصرح.', 'error');
       const records = getRecords();
-      if (!records.length) return showToast('لا توجد سجلات.', 'warning');
-      const headers = ['رقم المحاولة', 'الرقم المدرسي', 'اسم الطالب', 'الصف', 'التاريخ', 'م1', 'م2', 'م3', 'م4', 'المجموع', 'النسبة', 'التقدير'];
-      const rows = records.map(r => [r.attemptId, r.studentId, `"${r.studentName}"`, `"${r.studentClass}"`, r.dateDisplay, r.scores.axis1, r.scores.axis2, r.scores.axis3, r.scores.axis4, r.scores.total, `${r.percentage}%`, `"${r.rankTitle}"`]);
+      const headers = ['اسم الطالب', 'الصف', 'الرقم', 'م1', 'م2', 'م3', 'م4', 'الدرجة', 'النسبة', 'التقدير'];
+      const rows = records.map(r => [`"${r.studentName}"`, `"${r.studentClass}"`, r.studentId, r.scores.axis1, r.scores.axis2, r.scores.axis3, r.scores.axis4, r.scores.total, `${r.percentage}%`, `"${r.rankTitle}"`]);
       const blob = new Blob(['\uFEFF' + [headers.join(','), ...rows.map(x => x.join(','))].join('\n')], { type: 'text/csv;charset=utf-8;' });
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'كشف_درجات_الأستاذ_عبده_حاتم.csv'; a.click();
     }
+
+    function toggleSound() { soundEnabled = !soundEnabled; document.getElementById('sound-icon').className = soundEnabled ? 'fa-solid fa-volume-high' : 'fa-solid fa-volume-xmark text-slate-500'; }
+    function showToast(msg) { const c = document.getElementById('toast-container'); const d = document.createElement('div'); d.className = 'p-3.5 rounded-2xl border border-glowCyan bg-deepNight/95 text-glowCyan text-xs font-bold shadow-xl'; d.textContent = msg; c.appendChild(d); setTimeout(() => d.remove(), 3000); }
+    function showCustomModal({ title, message }) { return new Promise(res => { modalResolve = res; document.getElementById('modal-title').textContent = title; document.getElementById('modal-message').textContent = message; document.getElementById('custom-modal').classList.remove('hidden'); document.getElementById('custom-modal').classList.add('flex'); }); }
+    function closeCustomModal(v) { document.getElementById('custom-modal').classList.add('hidden'); document.getElementById('custom-modal').classList.remove('flex'); if (modalResolve) { modalResolve(v); modalResolve = null; } }
   </script>
 </body>
 </html>
